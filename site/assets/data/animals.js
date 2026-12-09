@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:07:11+00:00",
+  "guncelleme": "2026-12-09T11:07:42+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -6779,7 +6779,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Coco",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -6829,12 +6829,10 @@ window.KE_DATA = {
         "tarih": "2026-10-18T17:19:38+00:00"
       },
       "olusturma": "2026-10-18T17:19:38+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:07:40+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "coco boynunun altında minik bir kolyesi var. çok uysal ve çok oyuncu bir karakter. önüne oyuncak attığınız an kendine engel olamıyor. diğer kedilerle de arası çok iyi, onlarla da oyun oynamaya bayılıyor. 3 aylık dişi. kısırlaştırma şartı ile sahiplendirilecektir. sakin oyuncu",
-      "aramaEn": "coco she has a tiny necklace pattern under her neck. she has a very gentle and playful character. the moment you throw a toy in front of her, she can't resist. she gets along great with other cats and loves playing with them. she is 3 months old and female. she will be adopted on the condition of spaying. calm playful"
+      "arama": "coco boynunun altında minik bir kolyesi var. çok uysal ve çok oyuncu bir karakter. önüne oyuncak attığınız an kendine engel olamıyor. diğer kedilerle de arası çok iyi, onlarla da oyun oynamaya bayılıyor. 3 aylık dişi. kısırlaştırma şartı ile sahiplendirilecektir. sakin oyuncu"
     },
     {
       "id": "kopek-maya-687f37",
