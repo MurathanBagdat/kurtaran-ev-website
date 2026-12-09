@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:11:40+00:00",
+  "guncelleme": "2026-12-09T11:12:27+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -14324,7 +14324,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Limon",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Scottish Fold",
       "yasAy": 18,
@@ -14372,12 +14372,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-08-02T09:30:04+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:12:26+00:00",
       "yasMetni": "1,5 yaşında",
-      "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "limon scottish fold tam bir sevgi delisi, asla mırıldanmaktan vazgeçmeyen ve uyumayı çok seven dünyalar tatlısı bir prens. 1.5 yaşında, kısır erkek. sevecen sakin",
-      "aramaEn": "limon scottish fold a complete lovebug, a sweet prince who never stops purring and loves to sleep. 1.5 years old, neutered male. affectionate calm"
+      "arama": "limon scottish fold tam bir sevgi delisi, asla mırıldanmaktan vazgeçmeyen ve uyumayı çok seven dünyalar tatlısı bir prens. 1.5 yaşında, kısır erkek. sevecen sakin"
     },
     {
       "id": "kopek-ela-f664fd",
