@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:08:08+00:00",
+  "guncelleme": "2026-12-09T11:08:37+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -9572,7 +9572,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Pufi",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 2,
@@ -9624,12 +9624,10 @@ window.KE_DATA = {
         "tarih": "2026-09-17T06:57:53+00:00"
       },
       "olusturma": "2026-09-17T06:57:53+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:08:36+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "pufi pufi, kardeşi mufi ile birlikte tam bir tatlılık abidesi. her zaman birbirlerine sarılarak uyuyor, günün geri kalanında birlikte oyun oynuyorlar ve ne zaman sakinleşmeleri gerektiğini çok iyi biliyorlar. 2 aylık erkek yavru kedi, kısırlaştırma şartı ile sahiplendirilecektir. sevecen oyuncu sakin",
-      "aramaEn": "pufi pufi is a complete sweetheart along with his brother mufi. they always sleep cuddling each other and play together for the rest of the day, yet they know very well when it is time to calm down. he is a 2-month-old male kitten available for adoption on the condition of neutering. affectionate playful calm"
+      "arama": "pufi pufi, kardeşi mufi ile birlikte tam bir tatlılık abidesi. her zaman birbirlerine sarılarak uyuyor, günün geri kalanında birlikte oyun oynuyorlar ve ne zaman sakinleşmeleri gerektiğini çok iyi biliyorlar. 2 aylık erkek yavru kedi, kısırlaştırma şartı ile sahiplendirilecektir. sevecen oyuncu sakin"
     },
     {
       "id": "kedi-mufi-216d43",
