@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:03:19+00:00",
+  "guncelleme": "2026-12-09T11:03:35+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -1691,7 +1691,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Barınak Kardeş 2",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": 2,
@@ -1730,8 +1730,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DgP7FhADPR6-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -1744,12 +1744,10 @@ window.KE_DATA = {
         "tarih": "2026-11-27T14:44:13+00:00"
       },
       "olusturma": "2026-11-27T14:44:13+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:03:33+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "barınak kardeş 2 tekir belediye barınağından kurtarılan, dünya tatlısı ve uslu dişi yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sakin sevecen",
-      "aramaEn": "barınak kardeş 2 tabby a sweet and well-behaved female kitten rescued from the municipal shelter. available for adoption on the condition of future spaying. calm affectionate"
+      "arama": "barınak kardeş 2 tekir belediye barınağından kurtarılan, dünya tatlısı ve uslu dişi yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sakin sevecen"
     },
     {
       "id": "kedi-barinak-kardes-3-29d63a",
