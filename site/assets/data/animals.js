@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:11:03+00:00",
+  "guncelleme": "2026-12-09T11:11:40+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -12280,7 +12280,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Merida",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Ankara Kedisi",
       "yasAy": 6,
@@ -12330,12 +12330,10 @@ window.KE_DATA = {
         "tarih": "2026-08-28T09:06:37+00:00"
       },
       "olusturma": "2026-08-28T09:06:37+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:11:39+00:00",
       "yasMetni": "6 aylık",
-      "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
-      "arama": "merida ankara kedisi merida tam bir oyun hamuru! dokunduğunuz anda kendini bırakıp mayışıyor, şekilden şekile giriyor. kucak, sevgi, ilgi… hepsine bayılıyor. i̇nsanına sokulup saatlerce sevilmeye hazır, oyuncu ve sevgi dolu bir minnoş. oyuncu sevecen",
-      "aramaEn": "merida turkish angora merida is like play dough! the moment you touch her, she melts and relaxes into any shape. lap time, love, attention… she adores it all. she is a playful and affectionate little girl ready to snuggle up to her human and be petted for hours. playful affectionate"
+      "arama": "merida ankara kedisi merida tam bir oyun hamuru! dokunduğunuz anda kendini bırakıp mayışıyor, şekilden şekile giriyor. kucak, sevgi, ilgi… hepsine bayılıyor. i̇nsanına sokulup saatlerce sevilmeye hazır, oyuncu ve sevgi dolu bir minnoş. oyuncu sevecen"
     },
     {
       "id": "kopek-yaz-7a4b48",
