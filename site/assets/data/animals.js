@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:04:27+00:00",
+  "guncelleme": "2026-12-09T11:04:49+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -2947,7 +2947,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Keşkül",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 24,
@@ -2986,8 +2986,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-Df48udnDB3S-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -3000,12 +3000,10 @@ window.KE_DATA = {
         "tarih": "2026-11-18T16:36:01+00:00"
       },
       "olusturma": "2026-11-18T16:36:01+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:04:48+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "keşkül sokak kedisi keşkül, çok sevecen ve sevgi dolu bir oğlan. herkesle anlaşabilir ve yumuşacık tüyleriyle yanınıza kıvrılabilir. kendini sakince sevdirmeye bayılır ve hemen göbek açar. yaklaşık 2 yaşında, kısır bir erkek kedi. sevecen sakin",
-      "aramaEn": "keşkül domestic longhair keşkül is a very affectionate and loving boy. he gets along with everyone and loves to curl up next to you with his soft fur. he loves being gently petted and shows his belly right away. he is approximately 2 years old, neutered male cat. affectionate calm"
+      "arama": "keşkül sokak kedisi keşkül, çok sevecen ve sevgi dolu bir oğlan. herkesle anlaşabilir ve yumuşacık tüyleriyle yanınıza kıvrılabilir. kendini sakince sevdirmeye bayılır ve hemen göbek açar. yaklaşık 2 yaşında, kısır bir erkek kedi. sevecen sakin"
     },
     {
       "id": "kopek-lizzie-5661d9",
