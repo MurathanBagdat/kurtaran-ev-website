@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:06:33+00:00",
+  "guncelleme": "2026-12-09T11:06:55+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -5601,7 +5601,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Churros",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": 2,
@@ -5653,12 +5653,10 @@ window.KE_DATA = {
         "tarih": "2026-10-27T07:23:21+00:00"
       },
       "olusturma": "2026-10-27T07:23:21+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:06:53+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "churros tekir dünyalar tatlısı bıcır bıcır bir prens kendisi. oyun oynamaya, kendini insanlara sevdirmeye aşık. sevmelere doyamayacağınız ve ele avuca sığmayan bir ufaklık. bir kere bakan ikinci kez tekrar bakıyor, kendine öyle de hayran bıraktırıyor. 2 aylık, erkek. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen",
-      "aramaEn": "churros tabby he is a sweet and lively prince. he loves playing games and being petted by people. a little fellow you can't get enough of loving and who can't sit still. anyone who looks once takes a second look, leaving everyone in awe. 2 months old, male. will be adopted out on the condition of neutering. playful affectionate"
+      "arama": "churros tekir dünyalar tatlısı bıcır bıcır bir prens kendisi. oyun oynamaya, kendini insanlara sevdirmeye aşık. sevmelere doyamayacağınız ve ele avuca sığmayan bir ufaklık. bir kere bakan ikinci kez tekrar bakıyor, kendine öyle de hayran bıraktırıyor. 2 aylık, erkek. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen"
     },
     {
       "id": "kopek-pofik-ee7979",
