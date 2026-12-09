@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:04:49+00:00",
+  "guncelleme": "2026-12-09T11:05:15+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -3584,7 +3584,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Merida",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 9,
@@ -3638,12 +3638,10 @@ window.KE_DATA = {
         "tarih": "2026-11-12T19:04:43+00:00"
       },
       "olusturma": "2026-11-12T19:04:43+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:05:14+00:00",
       "yasMetni": "9 aylık",
-      "yasMetniEn": "9 months old",
       "yasGrubu": "yavru",
-      "arama": "merida sokak kedisi merida oyun oynamaya bayılıyor, bir o kadar da miskin ve uykuya düşkün. sevilirken oyun hamuruna dönüşüyor. sakin yapılı, uyumlu bir çocuk. cinsinden dolayı sağır, duymuyor. cinsinden dolayı sağır, duymuyor. oyuncu sakin sevecen",
-      "aramaEn": "merida domestic shorthair merida loves to play, but is just as lazy and fond of sleep. she turns into playdough when petted. she is a calm and adaptable cat. she is deaf due to her breed. deaf due to her breed. playful calm affectionate"
+      "arama": "merida sokak kedisi merida oyun oynamaya bayılıyor, bir o kadar da miskin ve uykuya düşkün. sevilirken oyun hamuruna dönüşüyor. sakin yapılı, uyumlu bir çocuk. cinsinden dolayı sağır, duymuyor. cinsinden dolayı sağır, duymuyor. oyuncu sakin sevecen"
     },
     {
       "id": "kopek-isimsiz-0697fc",
