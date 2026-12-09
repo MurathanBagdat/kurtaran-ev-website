@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:08:52+00:00",
+  "guncelleme": "2026-12-09T11:09:25+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -11154,7 +11154,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Kömür Kardeşler",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 2,
@@ -11198,12 +11198,10 @@ window.KE_DATA = {
         "tarih": "2026-09-05T06:17:59+00:00"
       },
       "olusturma": "2026-09-05T06:17:59+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:09:23+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "kömür kardeşler anneleriyle birlikte bir evden terk edilen kömür kardeşler'den biri. 2 aylık, kısırlaştırma şartı ile sahiplendirilecektir.",
-      "aramaEn": "kömür kardeşler one of the kömür siblings who was abandoned from a home along with their mother. 2 months old, available for adoption on the condition of future spaying/neutering."
+      "arama": "kömür kardeşler anneleriyle birlikte bir evden terk edilen kömür kardeşler'den biri. 2 aylık, kısırlaştırma şartı ile sahiplendirilecektir."
     },
     {
       "id": "kopek-erik-929619",
