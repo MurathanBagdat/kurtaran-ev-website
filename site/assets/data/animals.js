@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:03:51+00:00",
+  "guncelleme": "2026-12-09T11:04:27+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -2884,7 +2884,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Ollie",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Scottish Fold",
       "yasAy": 24,
@@ -2923,8 +2923,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-Df644vJDGpF-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -2937,12 +2937,10 @@ window.KE_DATA = {
         "tarih": "2026-11-19T10:40:57+00:00"
       },
       "olusturma": "2026-11-19T10:40:57+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:04:25+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "ollie scottish fold tombul yanaklı, yoğurulmaya müsait, öpülmeye bayılan (özellikle gıdıdan) sakin yapılı tam bir beyefendi olan ollie 2 yaşlarında kısır bir erkek kedi. sevgiye doyacağı ömürlük yuvasını arıyor. sakin sevecen",
-      "aramaEn": "ollie scottish fold ollie is a 2-year-old neutered male cat with chubby cheeks who loves being kissed, especially under his chin. he is a true gentleman with a calm disposition, looking for a forever home where he will be showered with love. calm affectionate"
+      "arama": "ollie scottish fold tombul yanaklı, yoğurulmaya müsait, öpülmeye bayılan (özellikle gıdıdan) sakin yapılı tam bir beyefendi olan ollie 2 yaşlarında kısır bir erkek kedi. sevgiye doyacağı ömürlük yuvasını arıyor. sakin sevecen"
     },
     {
       "id": "kedi-keskul-f1ed25",
