@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:06:05+00:00",
+  "guncelleme": "2026-12-09T11:06:20+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -5168,7 +5168,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Churros",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 2,
@@ -5214,12 +5214,10 @@ window.KE_DATA = {
         "tarih": "2026-11-01T08:58:09+00:00"
       },
       "olusturma": "2026-11-01T08:58:09+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:06:19+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "churros sokak kedisi churros, 2 aylık bir erkek kedi. günlerdir bir kafesin içinde yuvasını bekliyor, çocukluğu bir kafeste geçmesin. kısırlaştırma şartı ile sahiplendirilecektir.",
-      "aramaEn": "churros domestic shorthair churros is a 2-month-old male kitten. he has been waiting in a cage for days for a forever home; don't let his kittenhood pass behind bars. he is up for adoption on the condition of neutering."
+      "arama": "churros sokak kedisi churros, 2 aylık bir erkek kedi. günlerdir bir kafesin içinde yuvasını bekliyor, çocukluğu bir kafeste geçmesin. kısırlaştırma şartı ile sahiplendirilecektir."
     },
     {
       "id": "kedi-cilek-9b3d87",
