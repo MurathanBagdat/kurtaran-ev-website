@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:05:40+00:00",
+  "guncelleme": "2026-12-09T11:06:05+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -5042,7 +5042,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Pelinsu",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "British Shorthair",
       "yasAy": 12,
@@ -5079,8 +5079,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DfPMpS2jKda-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -5093,12 +5093,10 @@ window.KE_DATA = {
         "tarih": "2026-11-02T11:27:01+00:00"
       },
       "olusturma": "2026-11-02T11:27:01+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:06:04+00:00",
       "yasMetni": "1 yaşında",
-      "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
-      "arama": "pelinsu british shorthair pelinsu, bakmaya doyamayacağınız, sakin ve kendi halinde takılan güzeller güzeli bir kızdır. yaklaşık 1 yaşında, dişi ve kısırdır. sakin",
-      "aramaEn": "pelinsu british shorthair pelinsu is a gorgeous girl who is calm and minds her own business. she is around 1 year old, female, and spayed. calm"
+      "arama": "pelinsu british shorthair pelinsu, bakmaya doyamayacağınız, sakin ve kendi halinde takılan güzeller güzeli bir kızdır. yaklaşık 1 yaşında, dişi ve kısırdır. sakin"
     },
     {
       "id": "kopek-paris-d40877",
