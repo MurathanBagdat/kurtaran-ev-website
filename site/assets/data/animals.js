@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:13:19+00:00",
+  "guncelleme": "2026-12-09T11:13:35+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -14818,7 +14818,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Lola",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -14868,12 +14868,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-19T15:00:50+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:13:34+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "lola aşırı oyuncu ve sevgi dolu bir kız olan lola, tüm gün hareketleriyle sizi güldürebilir. çok oyun oynar fakat kolay yorulur ve hemen uzanır. lola'ya bol oyun oynayabileceği ve sevgi göreceği yeni yuvasını arıyoruz. 2.5 aylık, dişi. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen",
-      "aramaEn": "lola lola is an extremely playful and affectionate girl who will make you laugh all day with her antics. she plays a lot but gets tired easily and lies down right away. we are looking for a loving new home for lola where she can play plenty of games. she is 2.5 months old, female, and available for adoption on the condition of spaying. playful affectionate"
+      "arama": "lola aşırı oyuncu ve sevgi dolu bir kız olan lola, tüm gün hareketleriyle sizi güldürebilir. çok oyun oynar fakat kolay yorulur ve hemen uzanır. lola'ya bol oyun oynayabileceği ve sevgi göreceği yeni yuvasını arıyoruz. 2.5 aylık, dişi. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen"
     },
     {
       "id": "kopek-waffle-41f810",
