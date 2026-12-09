@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T10:54:20+00:00",
+  "guncelleme": "2026-12-09T11:02:48+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -1496,7 +1496,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Melodi",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "British Longhair",
       "yasAy": 24,
@@ -1548,12 +1548,10 @@ window.KE_DATA = {
         "tarih": "2026-11-28T08:20:46+00:00"
       },
       "olusturma": "2026-11-28T08:20:46+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:02:47+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "melodi british longhair sahibi vefat ettikten sonra aramıza katılan melodi, diğer kedilerden çekinen ve yoğun sevgi bekleyen bir can. i̇lgi görmediğinde yemek yemiyor, yerinden bile çıkmıyor. yaklaşık 2 yaşında, dişi ve kısır olan melodi kendini gerçekten sevecek yeni ailesini arıyor. çekingen sevecen",
-      "aramaEn": "melodi british longhair melodi joined us after her owner passed away. she is shy around other cats and deeply craves affection, refusing to eat or even leave her spot when she doesn't get attention. around 2 years old, female, and spayed, melodi is looking for a loving forever family. shy affectionate"
+      "arama": "melodi british longhair sahibi vefat ettikten sonra aramıza katılan melodi, diğer kedilerden çekinen ve yoğun sevgi bekleyen bir can. i̇lgi görmediğinde yemek yemiyor, yerinden bile çıkmıyor. yaklaşık 2 yaşında, dişi ve kısır olan melodi kendini gerçekten sevecek yeni ailesini arıyor. çekingen sevecen"
     },
     {
       "id": "kopek-poyraz-c27f65",
