@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T11:12:27+00:00",
+  "guncelleme": "2026-12-09T11:13:01+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -14630,7 +14630,7 @@
       "tur": "kedi",
       "isim": "Zambak",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -14680,12 +14680,10 @@
         "geriye": true
       },
       "olusturma": "2026-07-23T14:46:22+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:13:00+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "zambak zambak'ın bir gözü görmüyor. bu yüzden yeni şeylere biraz ürkek yaklaşıyor ve güvenmesi zaman alabiliyor. ama sevginizi ve sabrınızı hissettiğinde, tam bir sevgi pıtırcığına dönüşüyor. çok hareketli bir yavru değil; en sevdiği şey, sevdiği insanın yanına kıvrılıp huzurla uyumak. 3 aylık, dişi. kısırlaştırma şartı ile sahiplendirilecektir. bir gözü görmüyor. çekingen sakin sevecen",
-      "aramaEn": "zambak zambak is blind in one eye. because of this, she can be a bit timid around new things and takes time to build trust. however, once she feels your love and patience, she turns into a complete sweetheart. she is not a very active kitten; her favorite thing is curling up next to the person she loves and sleeping peacefully. she is 3 months old, female, and available for adoption on the condition of spaying. she is blind in one eye. shy calm affectionate"
+      "arama": "zambak zambak'ın bir gözü görmüyor. bu yüzden yeni şeylere biraz ürkek yaklaşıyor ve güvenmesi zaman alabiliyor. ama sevginizi ve sabrınızı hissettiğinde, tam bir sevgi pıtırcığına dönüşüyor. çok hareketli bir yavru değil; en sevdiği şey, sevdiği insanın yanına kıvrılıp huzurla uyumak. 3 aylık, dişi. kısırlaştırma şartı ile sahiplendirilecektir. bir gözü görmüyor. çekingen sakin sevecen"
     },
     {
       "id": "kedi-leydi-876b8e",
