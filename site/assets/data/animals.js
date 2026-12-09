@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:07:42+00:00",
+  "guncelleme": "2026-12-09T11:08:08+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -8269,7 +8269,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Miki",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 2,
@@ -8321,12 +8321,10 @@ window.KE_DATA = {
         "tarih": "2026-10-05T14:45:40+00:00"
       },
       "olusturma": "2026-10-05T14:45:40+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:08:07+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "miki minicik bedenine kocaman bir yürek sığdırmış miki. herkesle çok iyi anlaşıyor, keşfetmek ve eğlenmek ise onun işi. oyuncu, meraklı ve neşeli bir yavru. gözleri görüyor fakat bir gözü hayata daha kısık bakıyor. 2 aylık dişi, kısırlaştırma şartı ile sahiplendirilecektir. gözleri görüyor fakat bir gözü hayata daha kısık bakıyor. oyuncu meraklı sevecen",
-      "aramaEn": "miki miki has a big heart in her tiny body. she gets along very well with everyone, and exploring and having fun is her thing. she is a playful, curious, and cheerful kitten. she can see, but one of her eyes squints a bit. she is a 2-month-old female and will be adopted on the condition of spaying. she can see, but one of her eyes squints a bit. playful curious affectionate"
+      "arama": "miki minicik bedenine kocaman bir yürek sığdırmış miki. herkesle çok iyi anlaşıyor, keşfetmek ve eğlenmek ise onun işi. oyuncu, meraklı ve neşeli bir yavru. gözleri görüyor fakat bir gözü hayata daha kısık bakıyor. 2 aylık dişi, kısırlaştırma şartı ile sahiplendirilecektir. gözleri görüyor fakat bir gözü hayata daha kısık bakıyor. oyuncu meraklı sevecen"
     },
     {
       "id": "kopek-gunes-0b4485",
