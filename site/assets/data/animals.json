@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T11:09:25+00:00",
+  "guncelleme": "2026-12-09T11:11:03+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -11542,7 +11542,7 @@
       "tur": "kedi",
       "isim": "Marry",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -11592,12 +11592,10 @@
         "tarih": "2026-09-03T08:56:03+00:00"
       },
       "olusturma": "2026-09-03T08:56:03+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:11:02+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "marry marry, koşturmaktan çok huzurla yatmayı ve sevilmeyi seven 3 aylık dişi bir kedi. kucağınıza oturup huzurla uyuyacak, evinize sevgi katacak naif bir minik. kısırlaştırma şartı ile sahiplendirilecektir. sakin sevecen",
-      "aramaEn": "marry marry is a 3-month-old female kitten who prefers relaxing peacefully and being petted over running around. she is a gentle little kitten who will sleep peacefully in your lap and bring love to your home. she will be adopted on the condition of spaying. calm affectionate"
+      "arama": "marry marry, koşturmaktan çok huzurla yatmayı ve sevilmeyi seven 3 aylık dişi bir kedi. kucağınıza oturup huzurla uyuyacak, evinize sevgi katacak naif bir minik. kısırlaştırma şartı ile sahiplendirilecektir. sakin sevecen"
     },
     {
       "id": "kopek-tokyo-e0ddee",
