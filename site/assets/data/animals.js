@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:13:01+00:00",
+  "guncelleme": "2026-12-09T11:13:19+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -14692,7 +14692,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Leydi",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -14744,12 +14744,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-22T08:19:23+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:13:18+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "leydi tam bir prenses kendisi; herkesle iyi anlaşan, uyumlu ve çokça sevecen bir yavru leydi. oyun oynamayı ve uyumayı çok sever ama en sevdiği şey yeni arkadaşlar edinmek. 2.5 aylık, dişi. kısırlaştırma şartı ile sahiplendirilecektir. sevecen uyumlu oyuncu",
-      "aramaEn": "leydi leydi is a total princess; a friendly, adaptable, and very affectionate baby. she loves playing and sleeping, but her favorite thing is making new friends. she is 2.5 months old, female, and available for adoption on the condition of spaying when old enough. affectionate adaptable playful"
+      "arama": "leydi tam bir prenses kendisi; herkesle iyi anlaşan, uyumlu ve çokça sevecen bir yavru leydi. oyun oynamayı ve uyumayı çok sever ama en sevdiği şey yeni arkadaşlar edinmek. 2.5 aylık, dişi. kısırlaştırma şartı ile sahiplendirilecektir. sevecen uyumlu oyuncu"
     },
     {
       "id": "kopek-jackie-da9732",
