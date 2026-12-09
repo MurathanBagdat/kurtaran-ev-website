@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:05:15+00:00",
+  "guncelleme": "2026-12-09T11:05:40+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -3913,7 +3913,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Şevko",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Scottish Fold",
       "yasAy": 24,
@@ -3967,12 +3967,10 @@ window.KE_DATA = {
         "tarih": "2026-11-10T16:31:37+00:00"
       },
       "olusturma": "2026-11-10T16:31:37+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:05:38+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "şevko scottish fold toplu alanda çok korkuyor ve asla köşesinden çıkmak istemiyor. sakinliğe bayılıyor ve insanlarla aşırı uyumlu biri. kendine has karakteri, ciddi bakışları ve tatlı suratıyla tam bir küçük beyefendi! 2 yaşlarında, erkek ve kısır. sakin sevecen çekingen",
-      "aramaEn": "şevko scottish fold he gets very scared in crowded spaces and never wants to leave his corner. he loves peace and quiet and is extremely compatible with people. with his unique personality, serious expression, and sweet face, he is a true little gentleman! around 2 years old, male, and neutered. calm affectionate shy"
+      "arama": "şevko scottish fold toplu alanda çok korkuyor ve asla köşesinden çıkmak istemiyor. sakinliğe bayılıyor ve insanlarla aşırı uyumlu biri. kendine has karakteri, ciddi bakışları ve tatlı suratıyla tam bir küçük beyefendi! 2 yaşlarında, erkek ve kısır. sakin sevecen çekingen"
     },
     {
       "id": "kopek-kaju-fc067e",
