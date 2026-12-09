@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T11:06:20+00:00",
+  "guncelleme": "2026-12-09T11:06:33+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -5222,7 +5222,7 @@
       "tur": "kedi",
       "isim": "Çilek",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 2,
@@ -5268,12 +5268,10 @@
         "tarih": "2026-11-01T08:58:09+00:00"
       },
       "olusturma": "2026-11-01T08:58:09+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:06:31+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "çilek sokak kedisi çilek, 2 aylık bir dişi kedi. günlerdir bir kafesin içinde yuvasını bekliyor, çocukluğu bir kafeste geçmesin. kısırlaştırma şartı ile sahiplendirilecektir.",
-      "aramaEn": "çilek domestic shorthair çilek is a 2-month-old female kitten. she has been waiting in a cage for days for a forever home; don't let her kittenhood pass behind bars. she is up for adoption on the condition of spaying."
+      "arama": "çilek sokak kedisi çilek, 2 aylık bir dişi kedi. günlerdir bir kafesin içinde yuvasını bekliyor, çocukluğu bir kafeste geçmesin. kısırlaştırma şartı ile sahiplendirilecektir."
     },
     {
       "id": "kopek-pia-03b328",
