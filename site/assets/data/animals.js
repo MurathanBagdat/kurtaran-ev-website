@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:02:48+00:00",
+  "guncelleme": "2026-12-09T11:03:19+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -1628,7 +1628,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Barınak Kardeş 1",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 2,
@@ -1667,8 +1667,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DgP7FhADPR6-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -1681,12 +1681,10 @@ window.KE_DATA = {
         "tarih": "2026-11-27T14:44:13+00:00"
       },
       "olusturma": "2026-11-27T14:44:13+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:03:17+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "barınak kardeş 1 sokak kedisi siyah belediye barınağından kurtarılan, dünya tatlısı ve uslu siyah erkek yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sakin sevecen",
-      "aramaEn": "barınak kardeş 1 domestic shorthair black a sweet and well-behaved black male kitten rescued from the municipal shelter. available for adoption on the condition of future neutering. calm affectionate"
+      "arama": "barınak kardeş 1 sokak kedisi siyah belediye barınağından kurtarılan, dünya tatlısı ve uslu siyah erkek yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sakin sevecen"
     },
     {
       "id": "kedi-barinak-kardes-2-3f4fb6",
