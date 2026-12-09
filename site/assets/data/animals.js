@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-09T11:06:55+00:00",
+  "guncelleme": "2026-12-09T11:07:11+00:00",
   "sayi": 449,
   "hayvanlar": [
     {
@@ -5879,7 +5879,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Roma",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 24,
@@ -5918,8 +5918,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-De9D6UVjOPi-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -5932,12 +5932,10 @@ window.KE_DATA = {
         "tarih": "2026-10-26T10:24:22+00:00"
       },
       "olusturma": "2026-10-26T10:24:22+00:00",
-      "guncelleme": "2026-12-09T00:27:40+00:00",
+      "guncelleme": "2026-12-09T11:07:10+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "roma sokak kedisi roma, tıraş edilip terk edildi. geçmişinde ne yaşadı bilmiyoruz ama bu küçücük kalp yaşadıklarını hâlâ atlatamadı. çok korkak, hassas ve kalabalıkta yaşamaya dayanamayacak kadar duygusal bir kedi. günlerini sessiz bir köşeye kıvrılıp kendini herkesten saklayarak ve yeni yuvasını bekleyerek geçiriyor. 2 yaşlarında, kısır erkek kedi. çekingen hassas",
-      "aramaEn": "roma domestic shorthair roma was shaved and abandoned. we don't know what he went through in his past, but this little heart hasn't gotten over it yet. he is a very shy, sensitive, and emotional cat who cannot stand living in crowds. he spends his days curled up in a quiet corner, hiding from everyone and waiting for his new home. he is a neutered male, around 2 years old. shy sensitive"
+      "arama": "roma sokak kedisi roma, tıraş edilip terk edildi. geçmişinde ne yaşadı bilmiyoruz ama bu küçücük kalp yaşadıklarını hâlâ atlatamadı. çok korkak, hassas ve kalabalıkta yaşamaya dayanamayacak kadar duygusal bir kedi. günlerini sessiz bir köşeye kıvrılıp kendini herkesten saklayarak ve yeni yuvasını bekleyerek geçiriyor. 2 yaşlarında, kısır erkek kedi. çekingen hassas"
     },
     {
       "id": "kedi-baileys-46bc77",
