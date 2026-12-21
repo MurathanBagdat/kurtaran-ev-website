@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:36:38+00:00",
+  "guncelleme": "2026-12-21T11:37:47+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -29518,7 +29518,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Füme",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 18,
@@ -29558,8 +29558,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DE9eJaAgIOe-2.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -29573,12 +29573,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-18T08:37:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:37:43+00:00",
       "yasMetni": "1,5 yaşında",
-      "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "füme sokak kedisi uysal, bütün gün oturup okşansın, arada yatsın uyusun, yemek yesin... çok sakin, sosyal, diğer kedilerle sorunsuz bir beyefendi. 1-2 yaşlarında erkek, kısır oğlumuz yuvasını arıyor. uysal sakin sosyal sevecen",
-      "aramaEn": "füme domestic shorthair gentle, loves sitting and being petted all day, taking naps, and eating... a very calm, social gentleman who gets along great with other cats. our sweet neutered male, around 1-2 years old, is looking for his forever home. docile calm social affectionate"
+      "arama": "füme sokak kedisi uysal, bütün gün oturup okşansın, arada yatsın uyusun, yemek yesin... çok sakin, sosyal, diğer kedilerle sorunsuz bir beyefendi. 1-2 yaşlarında erkek, kısır oğlumuz yuvasını arıyor. uysal sakin sosyal sevecen"
     },
     {
       "id": "kopek-tofi-103259",
