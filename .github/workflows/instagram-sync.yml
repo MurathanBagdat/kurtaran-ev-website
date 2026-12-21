@@ -53,8 +53,11 @@ jobs:
 
       # Rapor her çalıştırmada oluşur (yeni ilan yoksa da): günlük RapidAPI
       # kota kullanımı her gün mailde görünür.
+      # continue-on-error: mail gitmezse iş "başarısız" sayılmasın; yoksa deploy
+      # atlanır ve ilanlar repoda kalıp siteye çıkmaz (16-21 Aralık 2026'da oldu).
       - name: Raporu e-postala (Gmail SMTP)
         if: ${{ always() && hashFiles('sync_rapor.md') != '' }}
+        continue-on-error: true
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
