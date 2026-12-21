@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:03:56+00:00",
+  "guncelleme": "2026-12-21T11:04:53+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -1356,7 +1356,7 @@
       "tur": "kedi",
       "isim": "Umut",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 4,
@@ -1410,12 +1410,10 @@
         "tarih": "2026-12-07T10:59:58+00:00"
       },
       "olusturma": "2026-12-07T10:59:58+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:04:52+00:00",
       "yasMetni": "4 aylık",
-      "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
-      "arama": "umut sokak kedisi umut 4 aylık erkek bir kedi. i̇nanılmaz sevecen, diğer kedilerle sosyal, iyi huylu ve sevgi dolu bir yavru. görme engelli olmasına rağmen bulunduğu ortama alışıp evin düzenini öğrendiğinde adeta gören bir kedi gibi hareket edebiliyor; oyun oynamasına, koşmasına ve mutlu bir hayat sürmesine engel olmuyor. kısırlaştırma şartıyla sahiplendirilecektir. görme engelli. sevecen sosyal oyuncu",
-      "aramaEn": "umut domestic shorthair umut is a 4-month-old male kitten. he is incredibly affectionate, social with other cats, good-natured, and full of love. despite being visually impaired, once he gets used to his environment and learns the layout of the home, he moves just like a cat that can see; it does not stop him from playing, running, and living a happy life. he will be adopted out on the condition of neutering. visually impaired. affectionate social playful"
+      "arama": "umut sokak kedisi umut 4 aylık erkek bir kedi. i̇nanılmaz sevecen, diğer kedilerle sosyal, iyi huylu ve sevgi dolu bir yavru. görme engelli olmasına rağmen bulunduğu ortama alışıp evin düzenini öğrendiğinde adeta gören bir kedi gibi hareket edebiliyor; oyun oynamasına, koşmasına ve mutlu bir hayat sürmesine engel olmuyor. kısırlaştırma şartıyla sahiplendirilecektir. görme engelli. sevecen sosyal oyuncu"
     },
     {
       "id": "kopek-izzie-fa2f7f",
