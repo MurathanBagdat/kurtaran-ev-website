@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:12:04+00:00",
+  "guncelleme": "2026-12-21T11:13:08+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -7523,7 +7523,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Aysu",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 6,
@@ -7571,12 +7571,10 @@ window.KE_DATA = {
         "tarih": "2026-10-23T06:33:50+00:00"
       },
       "olusturma": "2026-10-23T06:33:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:13:05+00:00",
       "yasMetni": "6 aylık",
-      "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
-      "arama": "aysu aysu, gözü çok kötü haldeyken bir gönüllü tarafından bulunup iyileştirildi. şu an keyfi gayet yerinde, insanlara bayılıyor ve kendini sevdirmek için koşarak geliyor. kedilere ise hâlâ alışmaya çalışıyor. gözü çok kötü haldeyken bulunup iyileştirildi. sevecen",
-      "aramaEn": "aysu aysu was rescued by a volunteer with a severe eye condition and has been fully healed. now feeling great, she absolutely loves people and eagerly runs over to get affection. she is still getting used to other cats. she was found with a severe eye condition and has been healed. affectionate"
+      "arama": "aysu aysu, gözü çok kötü haldeyken bir gönüllü tarafından bulunup iyileştirildi. şu an keyfi gayet yerinde, insanlara bayılıyor ve kendini sevdirmek için koşarak geliyor. kedilere ise hâlâ alışmaya çalışıyor. gözü çok kötü haldeyken bulunup iyileştirildi. sevecen"
     },
     {
       "id": "kopek-joy-f2fbae",
