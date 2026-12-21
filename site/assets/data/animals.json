@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:55:18+00:00",
+  "guncelleme": "2026-12-21T11:59:00+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -27919,7 +27919,7 @@
       "tur": "kedi",
       "isim": "Picasso Kardeşler",
       "cinsiyet": null,
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": null,
@@ -27963,12 +27963,10 @@
         "geriye": true
       },
       "olusturma": "2025-04-28T09:15:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:58:59+00:00",
       "yasMetni": null,
-      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "picasso kardeşler sokak kedisi picasso kardeşler ömürlük yuvalarını arıyor! cins olmayan bu sevimli yavrular kısırlaştırma şartı ile yuvalandırılacaktır.",
-      "aramaEn": "picasso kardeşler domestic shorthair picasso siblings are looking for their forever homes! these lovely non-breed kittens will be adopted on the condition of spaying/neutering."
+      "arama": "picasso kardeşler sokak kedisi picasso kardeşler ömürlük yuvalarını arıyor! cins olmayan bu sevimli yavrular kısırlaştırma şartı ile yuvalandırılacaktır."
     },
     {
       "id": "kedi-gunes-4df94d",
