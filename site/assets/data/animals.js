@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:22:40+00:00",
+  "guncelleme": "2026-12-21T11:24:17+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -17711,7 +17711,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Susam",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 24,
@@ -17761,12 +17761,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-26T09:08:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:24:15+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "susam susam çok tatlı ve alımlı bir prenses. her zaman sevilmek ister ama o an sevemiyorsanız da köşesinde uslu uslu oturup sırasını bekler. şimdi her zaman sevileceği ömürlük yuvasını arıyor. sevecen sakin",
-      "aramaEn": "susam susam is a very sweet and charming princess. she always wants to be loved, but if you can't pet her at that moment, she sits quietly in her corner and waits for her turn. she is now looking for a forever home where she will always be loved. affectionate calm"
+      "arama": "susam susam çok tatlı ve alımlı bir prenses. her zaman sevilmek ister ama o an sevemiyorsanız da köşesinde uslu uslu oturup sırasını bekler. şimdi her zaman sevileceği ömürlük yuvasını arıyor. sevecen sakin"
     },
     {
       "id": "kopek-kiss-0fd079",
