@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:07:19+00:00",
+  "guncelleme": "2026-12-21T11:10:47+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -4423,7 +4423,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Yavru 3",
       "cinsiyet": null,
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": null,
@@ -4469,12 +4469,10 @@ window.KE_DATA = {
         "tarih": "2026-11-16T18:24:53+00:00"
       },
       "olusturma": "2026-11-16T18:24:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:10:45+00:00",
       "yasMetni": null,
-      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "yavru 3 tekir henüz küçücük üç yavrumuz görme engelli. hayata dezavantajlı başladılar ama gelecekleri sizin sevginizle değişebilir. belki yüzünüzü hiç göremeyecekler ama sesinizi tanıyacak, sevginizi hissedecek ve size tüm kalpleriyle bağlanacaklar. onların gözleri olamasanız da dünyaları olabilirsiniz. görme engelli.",
-      "aramaEn": "yavru 3 tabby our three tiny kittens are visually impaired. they started life at a disadvantage, but their future can change with your love. they may never see your face, but they will recognize your voice, feel your love, and bond with you with all their hearts. even if you cannot be their eyes, you can be their world. visually impaired."
+      "arama": "yavru 3 tekir henüz küçücük üç yavrumuz görme engelli. hayata dezavantajlı başladılar ama gelecekleri sizin sevginizle değişebilir. belki yüzünüzü hiç göremeyecekler ama sesinizi tanıyacak, sevginizi hissedecek ve size tüm kalpleriyle bağlanacaklar. onların gözleri olamasanız da dünyaları olabilirsiniz. görme engelli."
     },
     {
       "id": "kopek-salsa-9a81d7",
