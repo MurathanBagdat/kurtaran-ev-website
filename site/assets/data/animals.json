@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:04:53+00:00",
+  "guncelleme": "2026-12-21T11:07:19+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -2506,7 +2506,7 @@
       "tur": "kedi",
       "isim": "Wontonton",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Exotic Shorthair",
       "yasAy": 24,
@@ -2545,8 +2545,8 @@
         "assets/img/animals/ig-DgUa2UzjHrj-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -2559,12 +2559,10 @@
         "tarih": "2026-11-29T08:38:44+00:00"
       },
       "olusturma": "2026-11-29T08:38:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:07:17+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "wontonton exotic shorthair wontonton, şaşkın bakışlı, mantı suratlı tatlılık abidesi bir oğlan. uyumlu, sakin bir kedi. ömürlük yuvasını arıyor. 2 yaşlarında, erkek ve kısır. sakin sevecen",
-      "aramaEn": "wontonton exotic shorthair wontonton is a sweet boy with a bewildered look and chubby cheeks. he is a harmonious, calm cat looking for his forever home. he is around 2 years old, male, and neutered. calm affectionate"
+      "arama": "wontonton exotic shorthair wontonton, şaşkın bakışlı, mantı suratlı tatlılık abidesi bir oğlan. uyumlu, sakin bir kedi. ömürlük yuvasını arıyor. 2 yaşlarında, erkek ve kısır. sakin sevecen"
     },
     {
       "id": "kopek-zuko-3bd8a7",
