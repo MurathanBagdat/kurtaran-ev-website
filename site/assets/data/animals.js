@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:45:04+00:00",
+  "guncelleme": "2026-12-21T11:46:06+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28822,7 +28822,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Köfte",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": null,
@@ -28870,12 +28870,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-27T05:59:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:46:05+00:00",
       "yasMetni": null,
-      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "köfte sokak kedisi genç olduğunu tahmin ettiğimiz köfte tam bir pofuduk. dişi, kısır, sevecen ve sevilmeyi seven bu güzel kızımız yeni ailesini arıyor. sevecen",
-      "aramaEn": "köfte domestic longhair köfte, who we estimate to be young, is a truly fluffy cat. this beautiful, spayed female is affectionate and loves being petted, and she is looking for her forever family. affectionate"
+      "arama": "köfte sokak kedisi genç olduğunu tahmin ettiğimiz köfte tam bir pofuduk. dişi, kısır, sevecen ve sevilmeyi seven bu güzel kızımız yeni ailesini arıyor. sevecen"
     },
     {
       "id": "kopek-alissa-10665e",
