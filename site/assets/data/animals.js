@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:50:56+00:00",
+  "guncelleme": "2026-12-21T11:52:02+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28221,7 +28221,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Lusie",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Scottish Fold",
       "yasAy": 8,
@@ -28269,12 +28269,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-21T15:49:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:52:00+00:00",
       "yasMetni": "8 aylık",
-      "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
-      "arama": "lusie scottish fold lusie üretim çocuklarından biri maalesef. 8 aylık dişi bir kız. çok sakin, sosyal biblo gibi bir bebek, ailesini arıyor. sakin sosyal",
-      "aramaEn": "lusie scottish fold lusie is unfortunately one of the cats rescued from a breeding facility. she is an 8-month-old female kitten. she is a very calm, social baby looking for her forever home. calm social"
+      "arama": "lusie scottish fold lusie üretim çocuklarından biri maalesef. 8 aylık dişi bir kız. çok sakin, sosyal biblo gibi bir bebek, ailesini arıyor. sakin sosyal"
     },
     {
       "id": "kedi-yildiz-d1f398",
