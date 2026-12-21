@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:25:44+00:00",
+  "guncelleme": "2026-12-21T11:26:53+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -17081,7 +17081,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Alice",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -17129,12 +17129,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-06T10:24:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:26:52+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "alice tam ısırmalık, tam mıncırmalık bir yavru olan alice, insan sesi duyduğu an kendini sevdirmek için can atıyor. gözleri ışığı algılayabiliyor. sesli oyuncaklara bayılan bir prenses. gözleri ışığı algılayabiliyor. sevecen oyuncu",
-      "aramaEn": "alice alice is an adorable kitten who eager to be petted the moment she hears a human voice. her eyes can perceive light. she is a little princess who loves noisy toys. her eyes can perceive light. affectionate playful"
+      "arama": "alice tam ısırmalık, tam mıncırmalık bir yavru olan alice, insan sesi duyduğu an kendini sevdirmek için can atıyor. gözleri ışığı algılayabiliyor. sesli oyuncaklara bayılan bir prenses. gözleri ışığı algılayabiliyor. sevecen oyuncu"
     },
     {
       "id": "kopek-dorris-34cf8f",
