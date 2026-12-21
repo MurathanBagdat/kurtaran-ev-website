@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:54:10+00:00",
+  "guncelleme": "2026-12-21T11:55:18+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -27977,7 +27977,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Güneş",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sarman",
       "yasAy": 12,
@@ -28027,12 +28027,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-28T07:18:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:55:16+00:00",
       "yasMetni": "1 yaşında",
-      "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
-      "arama": "güneş sarman 1 yaşlarında dişi kısır güneş kızımız. çok sevgi dolu, sosyal bir kedicik. ona ailesini arıyoruz. sevecen sosyal",
-      "aramaEn": "güneş ginger tabby our female spayed cat güneş is around 1 year old. she is a very affectionate and social little cat. we are looking for a forever home for her. affectionate social"
+      "arama": "güneş sarman 1 yaşlarında dişi kısır güneş kızımız. çok sevgi dolu, sosyal bir kedicik. ona ailesini arıyoruz. sevecen sosyal"
     },
     {
       "id": "kopek-limon-3e9d86",
