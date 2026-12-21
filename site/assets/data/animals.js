@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:49:54+00:00",
+  "guncelleme": "2026-12-21T11:50:56+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28281,7 +28281,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Yıldız",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": 3,
@@ -28329,12 +28329,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-17T10:37:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:50:54+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "yıldız tekir 3 aylık dişi bir kedi olan yıldız, parkta yürümekte zorlanırken bulundu. hafif bir incinme yaşamış olan bebek, tedavisinin ardından sağlığına kavuştu ve şimdi neşeyle koşup oynuyor. çok sevecen, konuşkan ve tatlı bir tekir olan yıldız, ömürlük yuvasını arıyor. zamanı geldiğinde kısırlaştırma şartı ile sahiplendirilecektir. yıldız parkı'nda bulunduğunda ters basmaktan ötürü bacağı incindiği için yürümekte zorlanıyordu, şu an tamamen iyileşti ve sorunsuz koşup oynayabiliyor. sevecen oyuncu",
-      "aramaEn": "yıldız tabby yıldız is a 3-month-old female kitten found in a park with a minor leg injury that made it hard for her to walk. after proper care, she has fully recovered and is now happily running and playing around. a very affectionate, vocal, and sweet tabby, yıldız is looking for her forever home. adoption is subject to a spay agreement when she reaches the appropriate age. when found in yıldız park, she had difficulty walking due to a minor leg injury from landing wrong, but she has now fully recovered and can run and play without any issues. affectionate playful"
+      "arama": "yıldız tekir 3 aylık dişi bir kedi olan yıldız, parkta yürümekte zorlanırken bulundu. hafif bir incinme yaşamış olan bebek, tedavisinin ardından sağlığına kavuştu ve şimdi neşeyle koşup oynuyor. çok sevecen, konuşkan ve tatlı bir tekir olan yıldız, ömürlük yuvasını arıyor. zamanı geldiğinde kısırlaştırma şartı ile sahiplendirilecektir. yıldız parkı'nda bulunduğunda ters basmaktan ötürü bacağı incindiği için yürümekte zorlanıyordu, şu an tamamen iyileşti ve sorunsuz koşup oynayabiliyor. sevecen oyuncu"
     },
     {
       "id": "kopek-defne-870a1b",
