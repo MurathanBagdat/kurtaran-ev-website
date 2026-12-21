@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:26:53+00:00",
+  "guncelleme": "2026-12-21T11:28:14+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -19447,7 +19447,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Köpük",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 24,
@@ -19497,12 +19497,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-24T07:01:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:28:13+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "köpük sahip bildiği kişiler tarafından terk edilen köpük, ilk geldiğinde çok korkmuş ve günlerce yemek yememişti. bu zorlu günleri atlatan köpük, artık yemek yiyor, oyun oynuyor ve insanlara tekrar güvenmek istiyor. sevdirirken kendinden geçen tatlı bir kedi. oyuncu sevecen",
-      "aramaEn": "köpük abandoned by the people she knew as family, köpük was very scared and didn't eat for days when she first arrived. having overcome those hard days, she is now eating, playing, and eager to trust humans again. she is a sweet cat who thoroughly enjoys being petted. playful affectionate"
+      "arama": "köpük sahip bildiği kişiler tarafından terk edilen köpük, ilk geldiğinde çok korkmuş ve günlerce yemek yememişti. bu zorlu günleri atlatan köpük, artık yemek yiyor, oyun oynuyor ve insanlara tekrar güvenmek istiyor. sevdirirken kendinden geçen tatlı bir kedi. oyuncu sevecen"
     },
     {
       "id": "kedi-thomas-8d0f24",
