@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:10:47+00:00",
+  "guncelleme": "2026-12-21T11:12:04+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -6657,7 +6657,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "İsimsiz",
       "cinsiyet": null,
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": null,
@@ -6701,12 +6701,10 @@ window.KE_DATA = {
         "tarih": "2026-10-29T11:19:23+00:00"
       },
       "olusturma": "2026-10-29T11:19:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:12:03+00:00",
       "yasMetni": null,
-      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "i̇simsiz tekir sokağa kulübesiyle atılan bir can daha… ne kadar bekledi bilmiyoruz. belki de onu bırakanların geri döneceğini sandı. oysa küçücük kalbi, hayatının bir anda neden değiştiğini hiç anlayamıyor. sahiplenmek, ömür boyu sorumluluk almaktır. yavrumuza ömür boyu yuva olmak için bize ulaşabilirsiniz.",
-      "aramaEn": "i̇simsiz tabby another sweet soul abandoned on the street with its shelter… we don't know how long it waited, perhaps thinking those who left would return. yet its little heart cannot comprehend why life changed so suddenly. adoption is a lifelong commitment. reach out to us to offer a forever home to this kitten."
+      "arama": "i̇simsiz tekir sokağa kulübesiyle atılan bir can daha… ne kadar bekledi bilmiyoruz. belki de onu bırakanların geri döneceğini sandı. oysa küçücük kalbi, hayatının bir anda neden değiştiğini hiç anlayamıyor. sahiplenmek, ömür boyu sorumluluk almaktır. yavrumuza ömür boyu yuva olmak için bize ulaşabilirsiniz."
     },
     {
       "id": "kopek-bati-c2758f",
