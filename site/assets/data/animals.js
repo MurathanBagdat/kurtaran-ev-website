@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:38:58+00:00",
+  "guncelleme": "2026-12-21T11:40:05+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -29140,7 +29140,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Sütlü",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 36,
@@ -29176,8 +29176,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DFxPEADACVC-2.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -29191,12 +29191,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-07T11:06:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:40:00+00:00",
       "yasMetni": "3 yaşında",
-      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "sütlü sokak kedisi sütlü, 3 yaşlarında kısırlaştırılmış erkek bir kedi. çok iyi huylu, sevecen ve tatlı bir mizaçla evin neşesi olmaya aday. uysal sevecen",
-      "aramaEn": "sütlü domestic cat sütlü is a neutered male cat around 3 years old. he is very gentle, affectionate, and sweet-tempered, ready to bring joy to his new home. gentle affectionate"
+      "arama": "sütlü sokak kedisi sütlü, 3 yaşlarında kısırlaştırılmış erkek bir kedi. çok iyi huylu, sevecen ve tatlı bir mizaçla evin neşesi olmaya aday. uysal sevecen"
     },
     {
       "id": "kedi-patates-3e5bfb",
