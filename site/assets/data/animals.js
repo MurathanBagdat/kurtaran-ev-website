@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:32:45+00:00",
+  "guncelleme": "2026-12-21T11:34:12+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -19977,7 +19977,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Sakız",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 12,
@@ -20027,12 +20027,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-24T08:11:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:34:07+00:00",
       "yasMetni": "1 yaşında",
-      "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
-      "arama": "sakız beyaz sakız, besleme sırasında bulunan çok sakin ve kendini sevdirmeye bayılan bir kedi. i̇lk bulunduğunda bakımsız ve kirliydi ancak şu an tertemiz. sizi gördüğü an yanınıza gelip sizinle iletişim kurmaya ve kendisini sevdirmeye çalışıyor. 1 yaş civarında, dişi ve kısırlaştırılmıştır. sakin sevecen",
-      "aramaEn": "sakız white sakız is a very calm and affectionate cat who loves getting affection, found during a feeding routine. when she was first rescued her coat wasn't clean, but now she is completely clean and well-cared for. the moment she sees you, she comes over to talk and seek affection. she is around 1 year old, female, and spayed. calm affectionate"
+      "arama": "sakız beyaz sakız, besleme sırasında bulunan çok sakin ve kendini sevdirmeye bayılan bir kedi. i̇lk bulunduğunda bakımsız ve kirliydi ancak şu an tertemiz. sizi gördüğü an yanınıza gelip sizinle iletişim kurmaya ve kendisini sevdirmeye çalışıyor. 1 yaş civarında, dişi ve kısırlaştırılmıştır. sakin sevecen"
     },
     {
       "id": "kedi-hank-fad120",
