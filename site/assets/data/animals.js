@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:21:29+00:00",
+  "guncelleme": "2026-12-21T11:22:40+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -17023,7 +17023,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Badem",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 2,
@@ -17071,12 +17071,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-07T08:05:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:22:35+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "badem badem kapımıza bırakıldı. i̇lk geldiğinde çok korkaktı ama şu an çok sevgi dolu. diğer kedilerle oyun oynamaya bayılıyor, başka bir kedi gördüğünde oyun oynamak için elinden geleni yapıyor. 2 aylık dişi bir yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sevecen oyuncu",
-      "aramaEn": "badem badem was left at our door. she was very scared when she first arrived, but now she is so full of love. she loves playing with other cats and does everything she can to play whenever she sees one. she is a 2-month-old female kitten. she will be adopted out on the condition of future spaying. affectionate playful"
+      "arama": "badem badem kapımıza bırakıldı. i̇lk geldiğinde çok korkaktı ama şu an çok sevgi dolu. diğer kedilerle oyun oynamaya bayılıyor, başka bir kedi gördüğünde oyun oynamak için elinden geleni yapıyor. 2 aylık dişi bir yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sevecen oyuncu"
     },
     {
       "id": "kedi-alice-ca5a9c",
