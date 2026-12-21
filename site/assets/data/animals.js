@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:40:05+00:00",
+  "guncelleme": "2026-12-21T11:45:04+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -29078,7 +29078,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Piraye",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Exotic Shorthair",
       "yasAy": 24,
@@ -29128,12 +29128,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-08T12:40:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:45:02+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "piraye exotic shorthair piraye 2 yaşlarında dişi bir exotic shorthair kedi. sakin ve sosyal bir kedicik. besleme sırasında sokaktan bulunan piraye, üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sokakta bulunduktan sonra üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sakin sosyal",
-      "aramaEn": "piraye exotic shorthair piraye is a female exotic shorthair cat around 2 years old. she is a calm and social kitty. rescued from the street during feeding, piraye underwent treatment for an upper respiratory infection. currently, she has no health issues. she received upper respiratory tract treatment after being found on the street. currently, she has no health issues. calm social"
+      "arama": "piraye exotic shorthair piraye 2 yaşlarında dişi bir exotic shorthair kedi. sakin ve sosyal bir kedicik. besleme sırasında sokaktan bulunan piraye, üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sokakta bulunduktan sonra üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sakin sosyal"
     },
     {
       "id": "kedi-sutlu-0b8062",
