@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:47:18+00:00",
+  "guncelleme": "2026-12-21T11:49:54+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28466,7 +28466,7 @@
       "tur": "kedi",
       "isim": "Karabiber",
       "cinsiyet": null,
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": null,
@@ -28516,12 +28516,10 @@
         "geriye": true
       },
       "olusturma": "2025-03-05T14:10:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:49:51+00:00",
       "yasMetni": null,
-      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "karabiber tekir tekir aşkı başkadır. doğduğundan beri bizimle olan karabiber, henüz yuvalandıramadıklarımızdan. kendine has çok güzel bir surata sahip. oyuncu, sevecen ve sosyal, dünyalar iyisi bir kedi. karabiber artık ailesiyle buluşsun. oyuncu sevecen sosyal",
-      "aramaEn": "karabiber tabby the love for a tabby is something special. karabiber, who has been with us since birth, is one of those we haven't been able to find a home for yet. karabiber has a beautiful, unique face. a wonderful cat who is playful, affectionate, and social. let's help karabiber meet their family. playful affectionate social"
+      "arama": "karabiber tekir tekir aşkı başkadır. doğduğundan beri bizimle olan karabiber, henüz yuvalandıramadıklarımızdan. kendine has çok güzel bir surata sahip. oyuncu, sevecen ve sosyal, dünyalar iyisi bir kedi. karabiber artık ailesiyle buluşsun. oyuncu sevecen sosyal"
     },
     {
       "id": "kopek-myles-bad49b",
