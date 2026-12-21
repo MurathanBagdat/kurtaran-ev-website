@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:59:00+00:00",
+  "guncelleme": "2026-12-21T12:00:05+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -27799,7 +27799,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Tomris",
       "cinsiyet": null,
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": null,
@@ -27847,12 +27847,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-01T15:56:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T12:00:04+00:00",
       "yasMetni": null,
-      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "tomris tekir alanımızın göbüş kedisi tomris tam bir tekirdir. çok sevecen, sevgi dolu ve çok tatlı bir kedi. ona güzel bir aile arıyoruz. sevecen sevgi dolu",
-      "aramaEn": "tomris tabby tomris, the chubby cat of our sanctuary, is a true tabby. she is a very affectionate, loving, and sweet cat. we are looking for a wonderful family for her. affectionate loving"
+      "arama": "tomris tekir alanımızın göbüş kedisi tomris tam bir tekirdir. çok sevecen, sevgi dolu ve çok tatlı bir kedi. ona güzel bir aile arıyoruz. sevecen sevgi dolu"
     },
     {
       "id": "kopek-tonton-c3fbf1",
