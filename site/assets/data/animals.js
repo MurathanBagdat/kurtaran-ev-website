@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:53:04+00:00",
+  "guncelleme": "2026-12-21T11:54:10+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28104,7 +28104,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Suki",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": 18,
@@ -28138,8 +28138,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DIyCNqvAtHB-2.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -28153,12 +28153,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-23T08:07:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:54:09+00:00",
       "yasMetni": "1,5 yaşında",
-      "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "suki tekir yavruluğundan beri bizimle olan suki, oyun oynamayı çok seven 1.5 yaşlarında dişi bir kedi. şansı bir türlü gülmeyen suki, kendisini sevgiyle sarıp sarmalayacak yuvasını arıyor. engelli kedi. oyuncu",
-      "aramaEn": "suki tabby cat suki, who has been with us since she was a kitten, is a playful 1.5-year-old female cat. she hasn't been lucky so far, but now she is looking for a loving forever home. disabled cat. playful"
+      "arama": "suki tekir yavruluğundan beri bizimle olan suki, oyun oynamayı çok seven 1.5 yaşlarında dişi bir kedi. şansı bir türlü gülmeyen suki, kendisini sevgiyle sarıp sarmalayacak yuvasını arıyor. engelli kedi. oyuncu"
     },
     {
       "id": "kedi-behzat-7d733d",
