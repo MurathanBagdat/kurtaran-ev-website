@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:13:08+00:00",
+  "guncelleme": "2026-12-21T11:14:22+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -10631,7 +10631,7 @@
       "tur": "kedi",
       "isim": "Lokum",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 24,
@@ -10681,12 +10681,10 @@
         "tarih": "2026-09-22T11:40:06+00:00"
       },
       "olusturma": "2026-09-22T11:40:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:14:20+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "lokum lokum, doğu barınağından geldi ve 5 aydır yuva bekliyor. biri onu sevsin diye herkesin gözünün içine bakıyor. geçmişinde neler yaşadı bilmiyoruz ama artık onun için yeni bir sayfa açılsın istiyoruz. 2 yaşlarında, erkek ve kısır. sevecen",
-      "aramaEn": "lokum lokum came from an eastern shelter and has been waiting for a home for 5 months. he looks into everyone's eyes hoping someone will love him. we don't know what he went through in his past, but we want to open a new chapter for him. he is around 2 years old, male, and neutered. affectionate"
+      "arama": "lokum lokum, doğu barınağından geldi ve 5 aydır yuva bekliyor. biri onu sevsin diye herkesin gözünün içine bakıyor. geçmişinde neler yaşadı bilmiyoruz ama artık onun için yeni bir sayfa açılsın istiyoruz. 2 yaşlarında, erkek ve kısır. sevecen"
     },
     {
       "id": "kopek-vita-d85956",
