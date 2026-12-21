@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:52:02+00:00",
+  "guncelleme": "2026-12-21T11:53:04+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28165,7 +28165,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Behzat",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "British Shorthair",
       "yasAy": 36,
@@ -28209,12 +28209,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-22T07:54:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:53:02+00:00",
       "yasMetni": "3 yaşında",
-      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "behzat british shorthair behzat, üretim mağduru bir çocuk. defalarca çiftleştirilmiş ve kötü koşullarda bakılmış 3 yaşlarındaki bu çocuk, hayatı boyunca güvende olacağı, çok sevileceği ailesini arıyor. üretim mağduru, defalarca çiftleştirilmiş ve kötü koşullarda bakılmış.",
-      "aramaEn": "behzat british shorthair behzat is a victim of breeding. this 3-year-old male cat, who was mated repeatedly and kept in poor conditions, is looking for a loving home where he will be safe for the rest of his life. victim of overbreeding, mated repeatedly and kept in poor conditions."
+      "arama": "behzat british shorthair behzat, üretim mağduru bir çocuk. defalarca çiftleştirilmiş ve kötü koşullarda bakılmış 3 yaşlarındaki bu çocuk, hayatı boyunca güvende olacağı, çok sevileceği ailesini arıyor. üretim mağduru, defalarca çiftleştirilmiş ve kötü koşullarda bakılmış."
     },
     {
       "id": "kedi-lusie-e7ecd8",
