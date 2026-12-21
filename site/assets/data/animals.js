@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:14:22+00:00",
+  "guncelleme": "2026-12-21T11:15:47+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -16715,7 +16715,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Korsan",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 2,
@@ -16765,12 +16765,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-10T09:02:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:15:45+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "korsan korsan, enfeksiyon nedeniyle bir gözünü kaybetti. ama diğer gözüyle hâlâ hayatın tüm güzelliklerini merakla izliyor. oyuncu, sevgi dolu ve insan odaklı minik bir kahraman. henüz çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. bu yüzden ona özenle bakabilecek, güvenli ve sevgi dolu ömürlük yuvasını arıyoruz. enfeksiyon nedeniyle bir gözünü kaybetti. çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. oyuncu sevecen meraklı",
-      "aramaEn": "korsan korsan lost one eye due to an infection, but he still watches all the beauties of life with curiosity through his other eye. he is a playful, affectionate, and human-oriented little hero. because he had to undergo surgery at a very young age, his immune system is a bit delicate. therefore, we are looking for a safe and loving forever home where he can be cared for with devotion. he lost one eye due to an infection. his immune system is a bit delicate because he had to undergo surgery at a very young age. playful affectionate curious"
+      "arama": "korsan korsan, enfeksiyon nedeniyle bir gözünü kaybetti. ama diğer gözüyle hâlâ hayatın tüm güzelliklerini merakla izliyor. oyuncu, sevgi dolu ve insan odaklı minik bir kahraman. henüz çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. bu yüzden ona özenle bakabilecek, güvenli ve sevgi dolu ömürlük yuvasını arıyoruz. enfeksiyon nedeniyle bir gözünü kaybetti. çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. oyuncu sevecen meraklı"
     },
     {
       "id": "kedi-minik-ef39b8",
