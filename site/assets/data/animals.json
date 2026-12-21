@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:46:06+00:00",
+  "guncelleme": "2026-12-21T11:47:18+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -28590,7 +28590,7 @@
       "tur": "kedi",
       "isim": "Tonton",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Tekir",
       "yasAy": 60,
@@ -28638,12 +28638,10 @@
         "geriye": true
       },
       "olusturma": "2025-03-01T14:28:48+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:47:16+00:00",
       "yasMetni": "5 yaşında",
-      "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "tonton tekir sevgi nedir bilmeyen tonton, orta yaşlarda, kısır, 3 bacaklı dünyalar tatlısı bir çocuk. tombik, yemeyi çok seven ama sevilmekten deli gibi korkan, elinizi uzattığınızda kaskatı kesilen tonton ailesini arıyor. 3 bacaklı. çekingen",
-      "aramaEn": "tonton domestic shorthair tonton, who has never known love, is a middle-aged, neutered, three-legged sweet cat. he is chubby and loves to eat, but he is extremely afraid of being petted and freezes when you reach out your hand. tonton is looking for his forever family. three-legged. shy"
+      "arama": "tonton tekir sevgi nedir bilmeyen tonton, orta yaşlarda, kısır, 3 bacaklı dünyalar tatlısı bir çocuk. tombik, yemeyi çok seven ama sevilmekten deli gibi korkan, elinizi uzattığınızda kaskatı kesilen tonton ailesini arıyor. 3 bacaklı. çekingen"
     },
     {
       "id": "kopek-max-cd39e5",
