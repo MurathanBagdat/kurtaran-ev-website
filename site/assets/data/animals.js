@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:24:17+00:00",
+  "guncelleme": "2026-12-21T11:25:44+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -19573,7 +19573,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Kova Kardeş 1",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 2,
@@ -19625,12 +19625,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-16T08:19:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:25:42+00:00",
       "yasMetni": "2 aylık",
-      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "kova kardeş 1 anneleri bir iş yerinde doğum yapıp yavrularını biraz büyüttükten sonra orada bırakmış. maalesef orada yaşamaları mümkün olmadığı için yolları bizimle kesişti. bıcır bıcır oyun oynayan, hem birbirleriyle hem oyuncaklarla oynamaya bayılan 5 mükemmel kardeşten biri. kendini sevdiren, hareketli ve çok tatlı bir yavru. yaş mama yiyor, ufaktan kuru mama yemeye de çalışıyor. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen hareketli",
-      "aramaEn": "kova kardeş 1 her mother gave birth at a workplace and left her there after raising her a bit. unfortunately, since it was not possible for them to live there, her path crossed with us. she is one of 5 wonderful siblings who love to play constantly, both with each other and with toys. she is an energetic, affectionate, and very sweet kitten. she eats wet food and is starting to try dry food. available for adoption on the condition of spaying/neutering. playful affectionate active"
+      "arama": "kova kardeş 1 anneleri bir iş yerinde doğum yapıp yavrularını biraz büyüttükten sonra orada bırakmış. maalesef orada yaşamaları mümkün olmadığı için yolları bizimle kesişti. bıcır bıcır oyun oynayan, hem birbirleriyle hem oyuncaklarla oynamaya bayılan 5 mükemmel kardeşten biri. kendini sevdiren, hareketli ve çok tatlı bir yavru. yaş mama yiyor, ufaktan kuru mama yemeye de çalışıyor. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen hareketli"
     },
     {
       "id": "kopek-benek-85e94a",
