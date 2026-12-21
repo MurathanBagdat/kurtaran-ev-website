@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:35:25+00:00",
+  "guncelleme": "2026-12-21T11:36:38+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -29648,7 +29648,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Puantiye",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Smokin",
       "yasAy": 6,
@@ -29698,12 +29698,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-11T17:24:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:36:35+00:00",
       "yasMetni": "6 aylık",
-      "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
-      "arama": "puantiye smokin 6 aylık dişi, kısır puantiye yuva arıyor. elimizde büyüyen puantiye'nin kardeşleri yuvalandı ama kendisi bizimle kaldı. puantiye çok sevgi dolu, uykucu ve oyun oynamayı seven tatlı mı tatlı bir bebek. sevecen sakin oyuncu",
-      "aramaEn": "puantiye tuxedo 6-month-old spayed female puantiye is looking for a forever home. raised in our care, her siblings were adopted, but puantiye stayed with us. she is a very affectionate, sleepy, and playful sweet baby. affectionate calm playful"
+      "arama": "puantiye smokin 6 aylık dişi, kısır puantiye yuva arıyor. elimizde büyüyen puantiye'nin kardeşleri yuvalandı ama kendisi bizimle kaldı. puantiye çok sevgi dolu, uykucu ve oyun oynamayı seven tatlı mı tatlı bir bebek. sevecen sakin oyuncu"
     }
   ]
 };
