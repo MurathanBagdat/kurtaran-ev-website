@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:34:12+00:00",
+  "guncelleme": "2026-12-21T11:35:25+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -20097,7 +20097,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Nana",
       "cinsiyet": "disi",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": null,
       "yasAy": 3,
@@ -20149,12 +20149,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-21T06:20:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:35:23+00:00",
       "yasMetni": "3 aylık",
-      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "nana nana, oyun oynamayı seven ancak biraz korkak bir kedi. otoparkta annesi tarafından terk edilmiş halde kardeşleriyle bulundu. kardeşlerine göre daha çekingen olsa da sevilmek istediğinde kendini çok güzel sevdiriyor. yuvasında tam bir sakin melek olacak 2.5 aylık dişi bir kedi. oyuncu çekingen sevecen sakin",
-      "aramaEn": "nana nana is a playful kitten who is a bit shy at first. she was found in a parking lot with her siblings after being abandoned by their mother. although a little more fearful than her siblings, she warms up wonderfully when given affection. at 2.5 months old, this female kitten will be a calm angel in a home. playful shy affectionate calm"
+      "arama": "nana nana, oyun oynamayı seven ancak biraz korkak bir kedi. otoparkta annesi tarafından terk edilmiş halde kardeşleriyle bulundu. kardeşlerine göre daha çekingen olsa da sevilmek istediğinde kendini çok güzel sevdiriyor. yuvasında tam bir sakin melek olacak 2.5 aylık dişi bir kedi. oyuncu çekingen sevecen sakin"
     },
     {
       "id": "kedi-alex-9fb1f4",
