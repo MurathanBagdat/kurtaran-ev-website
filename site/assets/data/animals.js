@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:02:46+00:00",
+  "guncelleme": "2026-12-21T11:03:56+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -1988,7 +1988,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Lazlo",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Scottish Fold",
       "yasAy": 36,
@@ -2027,8 +2027,8 @@ window.KE_DATA = {
         "assets/img/animals/ig-DgfSVk8jboE-5.jpg"
       ],
       "tahmini": [
-        "yasAy",
-        "cins"
+        "cins",
+        "yasAy"
       ],
       "ornek": false,
       "kaynak": {
@@ -2041,12 +2041,10 @@ window.KE_DATA = {
         "tarih": "2026-12-03T13:56:00+00:00"
       },
       "olusturma": "2026-12-03T13:56:00+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:03:55+00:00",
       "yasMetni": "3 yaşında",
-      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "lazlo scottish fold ciddi bakışlarının arkasında yumuşacık huylu, ürkek, bir yere ait olma hissini tekrar yaşadığında ortaya çıkacak o muhteşem karakterini merakla beklediğimiz lazlo, toplu yaşam alanına uyum sağlayamayan hassas çocuklardan biri. onu güvende hissettirip çok sevecek yuvasını arıyor. sevecen çekingen",
-      "aramaEn": "lazlo scottish fold behind his serious look lies a soft-natured, shy boy. lazlo is one of our sensitive cats who struggles in a communal shelter environment. he is looking for a loving home where he can feel safe and show his true wonderful character. affectionate shy"
+      "arama": "lazlo scottish fold ciddi bakışlarının arkasında yumuşacık huylu, ürkek, bir yere ait olma hissini tekrar yaşadığında ortaya çıkacak o muhteşem karakterini merakla beklediğimiz lazlo, toplu yaşam alanına uyum sağlayamayan hassas çocuklardan biri. onu güvende hissettirip çok sevecek yuvasını arıyor. sevecen çekingen"
     },
     {
       "id": "kopek-minnie-2ab413",
