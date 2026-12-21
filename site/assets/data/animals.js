@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:37:47+00:00",
+  "guncelleme": "2026-12-21T11:38:58+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -29203,7 +29203,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Patates",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sarman",
       "yasAy": 36,
@@ -29251,12 +29251,10 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-06T10:52:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:38:56+00:00",
       "yasMetni": "3 yaşında",
-      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "patates sarman patates, 3 yaşlarında kısır erkek bir sarman kedi. çok sevecen, tatlı ve tonton bir çocuk. sevecen",
-      "aramaEn": "patates orange tabby patates is a neutered male orange tabby cat around 3 years old. he is very affectionate, sweet, and wonderfully chubby. affectionate"
+      "arama": "patates sarman patates, 3 yaşlarında kısır erkek bir sarman kedi. çok sevecen, tatlı ve tonton bir çocuk. sevecen"
     },
     {
       "id": "kopek-nine-0c277b",
