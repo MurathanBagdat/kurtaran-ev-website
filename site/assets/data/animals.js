@@ -1,7 +1,7 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T11:01:03+00:00",
+  "guncelleme": "2026-12-21T11:02:46+00:00",
   "sayi": 468,
   "hayvanlar": [
     {
@@ -1154,7 +1154,7 @@ window.KE_DATA = {
       "tur": "kedi",
       "isim": "Leon",
       "cinsiyet": "erkek",
-      "durum": "yuva-ariyor",
+      "durum": "yuvalandi",
       "konum": null,
       "cins": "Sokak kedisi",
       "yasAy": 24,
@@ -1208,12 +1208,10 @@ window.KE_DATA = {
         "tarih": "2026-12-10T06:32:52+00:00"
       },
       "olusturma": "2026-12-10T06:32:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-21T11:02:44+00:00",
       "yasMetni": "2 yaşında",
-      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "leon sokak kedisi saklambaç oynamaya bayılan, sevgi dolu bir yakışıklı! en büyük keyfi sere serpe uyumak, bol bol sevilmek ve sevginin tadını çıkarmak. sakin huylu, kendine has karakteriyle insanın kalbini sıcacık yapan, dünya tatlısı bir oğlan. oyuncu sevecen sakin",
-      "aramaEn": "leon domestic cat a handsome boy full of love who loves playing hide-and-seek! his greatest joy is sleeping comfortably, being loved, and enjoying affection. a sweet boy with a calm temperament and a unique personality that warms your heart. playful affectionate calm"
+      "arama": "leon sokak kedisi saklambaç oynamaya bayılan, sevgi dolu bir yakışıklı! en büyük keyfi sere serpe uyumak, bol bol sevilmek ve sevginin tadını çıkarmak. sakin huylu, kendine has karakteriyle insanın kalbini sıcacık yapan, dünya tatlısı bir oğlan. oyuncu sevecen sakin"
     },
     {
       "id": "kopek-lili-a5389a",
