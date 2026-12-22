@@ -1,9 +1,142 @@
 /* Otomatik üretildi — bu dosyayı elle düzenlemeyin.
    Kaynak: assets/data/animals.json · Üreten: tools/animals.py */
 window.KE_DATA = {
-  "guncelleme": "2026-12-21T12:00:05+00:00",
-  "sayi": 468,
+  "guncelleme": "2026-12-22T20:07:55+00:00",
+  "sayi": 470,
   "hayvanlar": [
+    {
+      "id": "kopek-boza-b18d60",
+      "tur": "kopek",
+      "isim": "Boza",
+      "cinsiyet": "erkek",
+      "durum": "yuva-ariyor",
+      "konum": "Gönüllü geçici yuva",
+      "cins": "Maltese",
+      "yasAy": 48,
+      "kiloKg": 4.0,
+      "kiloKgMax": 5.0,
+      "boyut": "kucuk",
+      "renk": null,
+      "kisir": true,
+      "asili": null,
+      "cipli": null,
+      "ozelBakim": null,
+      "saglikNotu": "Travmaları bulunmaktadır.",
+      "cocuklaUyum": false,
+      "kopeklerleUyum": true,
+      "kedilerleUyum": true,
+      "karakter": [
+        "çekingen",
+        "sevecen"
+      ],
+      "aciklama": "Boza 4 yaşlarında, 4-5 kiloluk, kısır erkek, travmaları olan bir çocuk. İnsanlardan korkuyor ve zor güveniyor. Güvendikçe, yavaş yavaş kendisini teslim etmeye başlıyor fakat ona sabırla yaklaşacak, zaman ve alan tanıyacak, deneyimli bir yuvaya ihtiyacı var. Alışmaya başladığında kendini açıyor ve kendini sevdiriyor, hatta yanınıza, kucağınıza gelip kendi kendine size sevgisini göstermeye başlıyor. Başka hayvanlarla aynı evi paylaşabiliyor; kedi ve başka köpeklerle beraber yaşayabiliyor. Apartman hayatına alışık. Tuvalet eğitimi ped destekli olarak var. Tasmaya alışık. Şehir gürültüsü ve trafik seslerinden korkmuyor. Zamanla travmalarını aşmasına yardım edecek, deneyimli ve çocuksuz bir yuva aranıyor.",
+      "cinsEn": "Maltese",
+      "renkEn": null,
+      "konumEn": "Volunteer foster home",
+      "saglikNotuEn": "He has trauma.",
+      "karakterEn": [
+        "shy",
+        "affectionate"
+      ],
+      "aciklamaEn": "Boza is a 4-year-old, 4-5 kg neutered male dog with trauma. He is afraid of people and has trouble trusting. As he gains trust, he slowly opens up, but he needs an experienced home that will approach him with patience and give him time and space. Once he gets comfortable, he shows his affection and even comes to sit beside or on your lap. He can live with other animals, including cats and dogs. He is used to apartment life, pad-trained, and leash-trained. He is not afraid of city noise and traffic. An experienced, child-free home is needed to help him overcome his trauma over time.",
+      "fotograflar": [
+        "assets/img/animals/ig-DhQkoInDmfb-0.jpg",
+        "assets/img/animals/ig-DhQkoInDmfb-1.jpg",
+        "assets/img/animals/ig-DhQkoInDmfb-2.jpg",
+        "assets/img/animals/ig-DhQkoInDmfb-3.jpg",
+        "assets/img/animals/ig-DhQkoInDmfb-4.jpg",
+        "assets/img/animals/ig-DhQkoInDmfb-5.jpg"
+      ],
+      "tahmini": [
+        "yasAy"
+      ],
+      "ornek": false,
+      "kaynak": {
+        "tip": "instagram",
+        "hesap": "kurtaranev_kopekleri",
+        "gonderiId": "DhQkoInDmfb",
+        "sira": 0,
+        "ayristirici": "ai",
+        "baglanti": "https://www.instagram.com/p/DhQkoInDmfb/",
+        "tarih": "2026-12-22T17:18:36+00:00"
+      },
+      "olusturma": "2026-12-22T17:18:36+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
+      "yasMetni": "4 yaşında",
+      "yasMetniEn": "4 years old",
+      "yasGrubu": "yetiskin",
+      "arama": "boza maltese gönüllü geçici yuva boza 4 yaşlarında, 4-5 kiloluk, kısır erkek, travmaları olan bir çocuk. i̇nsanlardan korkuyor ve zor güveniyor. güvendikçe, yavaş yavaş kendisini teslim etmeye başlıyor fakat ona sabırla yaklaşacak, zaman ve alan tanıyacak, deneyimli bir yuvaya ihtiyacı var. alışmaya başladığında kendini açıyor ve kendini sevdiriyor, hatta yanınıza, kucağınıza gelip kendi kendine size sevgisini göstermeye başlıyor. başka hayvanlarla aynı evi paylaşabiliyor; kedi ve başka köpeklerle beraber yaşayabiliyor. apartman hayatına alışık. tuvalet eğitimi ped destekli olarak var. tasmaya alışık. şehir gürültüsü ve trafik seslerinden korkmuyor. zamanla travmalarını aşmasına yardım edecek, deneyimli ve çocuksuz bir yuva aranıyor. travmaları bulunmaktadır. çekingen sevecen",
+      "aramaEn": "boza maltese volunteer foster home boza is a 4-year-old, 4-5 kg neutered male dog with trauma. he is afraid of people and has trouble trusting. as he gains trust, he slowly opens up, but he needs an experienced home that will approach him with patience and give him time and space. once he gets comfortable, he shows his affection and even comes to sit beside or on your lap. he can live with other animals, including cats and dogs. he is used to apartment life, pad-trained, and leash-trained. he is not afraid of city noise and traffic. an experienced, child-free home is needed to help him overcome his trauma over time. he has trauma. shy affectionate"
+    },
+    {
+      "id": "kopek-zarif-c393fb",
+      "tur": "kopek",
+      "isim": "Zarif",
+      "cinsiyet": "disi",
+      "durum": "yuva-ariyor",
+      "konum": "Gönüllü geçici yuva",
+      "cins": "Terrier",
+      "yasAy": 18,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
+      "boyut": "kucuk",
+      "renk": null,
+      "kisir": null,
+      "asili": null,
+      "cipli": null,
+      "ozelBakim": null,
+      "saglikNotu": null,
+      "cocuklaUyum": null,
+      "kopeklerleUyum": true,
+      "kedilerleUyum": true,
+      "karakter": [
+        "sevecen",
+        "oyuncu",
+        "sakin",
+        "eğitimli"
+      ],
+      "aciklama": "Zarif, 1-2 yaşlarında, insan canlısı bir kız. Kedilerle ve köpeklerle çok iyi geçiniyor. Oyun oynamayı da, kıvrılıp sizinle yumuş yumuş yatmayı da çok seviyor. Tuvalet eğitimi yeni yeni oturuyor. Arabada çok rahat ve tasmada çok uyumlu. Ponçik huylu kızımız ömürlük yuvasını arıyor.",
+      "cinsEn": "Terrier",
+      "renkEn": null,
+      "konumEn": "Volunteer foster home",
+      "saglikNotuEn": null,
+      "karakterEn": [
+        "affectionate",
+        "playful",
+        "calm",
+        "trained"
+      ],
+      "aciklamaEn": "Zarif is a 1-2 year old sweet girl who is devoted to humans. She gets along great with both cats and dogs. She loves playing games as well as curling up next to you for cuddles. Her house training is currently in progress. She is very comfortable riding in cars and walks very well on a leash. She is looking for her forever home.",
+      "fotograflar": [
+        "assets/img/animals/ig-DhQPgpyjgAS-0.jpg",
+        "assets/img/animals/ig-DhQPgpyjgAS-1.jpg",
+        "assets/img/animals/ig-DhQPgpyjgAS-2.jpg",
+        "assets/img/animals/ig-DhQPgpyjgAS-3.jpg",
+        "assets/img/animals/ig-DhQPgpyjgAS-4.jpg",
+        "assets/img/animals/ig-DhQPgpyjgAS-5.jpg"
+      ],
+      "tahmini": [
+        "yasAy",
+        "kiloKg"
+      ],
+      "ornek": false,
+      "kaynak": {
+        "tip": "instagram",
+        "hesap": "kurtaranev_kopekleri",
+        "gonderiId": "DhQPgpyjgAS",
+        "sira": 0,
+        "ayristirici": "ai",
+        "baglanti": "https://www.instagram.com/p/DhQPgpyjgAS/",
+        "tarih": "2026-12-22T14:14:05+00:00"
+      },
+      "olusturma": "2026-12-22T14:14:05+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
+      "yasMetni": "1,5 yaşında",
+      "yasMetniEn": "1.5 years old",
+      "yasGrubu": "yetiskin",
+      "arama": "zarif terrier gönüllü geçici yuva zarif, 1-2 yaşlarında, insan canlısı bir kız. kedilerle ve köpeklerle çok iyi geçiniyor. oyun oynamayı da, kıvrılıp sizinle yumuş yumuş yatmayı da çok seviyor. tuvalet eğitimi yeni yeni oturuyor. arabada çok rahat ve tasmada çok uyumlu. ponçik huylu kızımız ömürlük yuvasını arıyor. sevecen oyuncu sakin eğitimli",
+      "aramaEn": "zarif terrier volunteer foster home zarif is a 1-2 year old sweet girl who is devoted to humans. she gets along great with both cats and dogs. she loves playing games as well as curling up next to you for cuddles. her house training is currently in progress. she is very comfortable riding in cars and walks very well on a leash. she is looking for her forever home. affectionate playful calm trained"
+    },
     {
       "id": "kedi-kedi-1-ba79b0",
       "tur": "kedi",
@@ -55,7 +188,7 @@ window.KE_DATA = {
         "tarih": "2026-12-21T07:49:20+00:00"
       },
       "olusturma": "2026-12-21T07:49:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -113,7 +246,7 @@ window.KE_DATA = {
         "tarih": "2026-12-21T07:49:20+00:00"
       },
       "olusturma": "2026-12-21T07:49:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -129,8 +262,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 24,
-      "kiloKg": 14,
-      "kiloKgMax": 20,
+      "kiloKg": 14.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -179,7 +312,7 @@ window.KE_DATA = {
         "tarih": "2026-12-20T08:45:07+00:00"
       },
       "olusturma": "2026-12-20T08:45:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -243,7 +376,7 @@ window.KE_DATA = {
         "tarih": "2026-12-20T08:07:34+00:00"
       },
       "olusturma": "2026-12-20T08:07:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -306,7 +439,7 @@ window.KE_DATA = {
         "tarih": "2026-12-19T13:19:32+00:00"
       },
       "olusturma": "2026-12-19T13:19:32+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -322,8 +455,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Dalmaçyalı melezi",
       "yasAy": 30,
-      "kiloKg": 16,
-      "kiloKgMax": 22,
+      "kiloKg": 16.0,
+      "kiloKgMax": 22.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -369,7 +502,7 @@ window.KE_DATA = {
         "tarih": "2026-12-18T12:23:30+00:00"
       },
       "olusturma": "2026-12-18T12:23:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -433,7 +566,7 @@ window.KE_DATA = {
         "tarih": "2026-12-18T10:18:57+00:00"
       },
       "olusturma": "2026-12-18T10:18:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -499,7 +632,7 @@ window.KE_DATA = {
         "tarih": "2026-12-17T16:48:33+00:00"
       },
       "olusturma": "2026-12-17T16:48:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -565,7 +698,7 @@ window.KE_DATA = {
         "tarih": "2026-12-16T17:53:28+00:00"
       },
       "olusturma": "2026-12-16T17:53:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -628,7 +761,7 @@ window.KE_DATA = {
         "tarih": "2026-12-15T12:28:28+00:00"
       },
       "olusturma": "2026-12-15T12:28:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 aylık",
       "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
@@ -697,7 +830,7 @@ window.KE_DATA = {
         "tarih": "2026-12-15T10:22:02+00:00"
       },
       "olusturma": "2026-12-15T10:22:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -713,8 +846,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "İngiliz Pointer",
       "yasAy": 36,
-      "kiloKg": 16,
-      "kiloKgMax": 22,
+      "kiloKg": 16.0,
+      "kiloKgMax": 22.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -765,7 +898,7 @@ window.KE_DATA = {
         "tarih": "2026-12-14T15:31:37+00:00"
       },
       "olusturma": "2026-12-14T15:31:37+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -827,10 +960,12 @@ window.KE_DATA = {
         "tarih": "2026-12-13T14:59:33+00:00"
       },
       "olusturma": "2026-12-13T14:59:33+00:00",
-      "guncelleme": "2026-12-21T10:59:59+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "9 aylık",
+      "yasMetniEn": "9 months old",
       "yasGrubu": "yavru",
-      "arama": "fener tekir fener, sokakta bulunup tedavisi yaptırılmış 9 aylık kısır dişi bir kedi. tanımadığı insanlara karşı çekingen ve saklanıyor ancak güvendiği kişilerin yanında omzundan inmeyen sevecen bir can. tekrar insanlara güvenebileceği sevgi dolu yuvasını arıyor. sokakta bulundu, tedavisi gönüllü tarafından yaptırıldı. çekingen sevecen"
+      "arama": "fener tekir fener, sokakta bulunup tedavisi yaptırılmış 9 aylık kısır dişi bir kedi. tanımadığı insanlara karşı çekingen ve saklanıyor ancak güvendiği kişilerin yanında omzundan inmeyen sevecen bir can. tekrar insanlara güvenebileceği sevgi dolu yuvasını arıyor. sokakta bulundu, tedavisi gönüllü tarafından yaptırıldı. çekingen sevecen",
+      "aramaEn": "fener tabby fener is a 9-month-old spayed female cat who was found on the street and received medical care. she is shy around strangers and tends to hide, but she is very affectionate with people she trusts. she is looking for a loving home where she can learn to trust humans again. found on the street and received medical treatment funded by a volunteer. shy affectionate"
     },
     {
       "id": "kedi-niko-456dd0",
@@ -882,7 +1017,7 @@ window.KE_DATA = {
         "tarih": "2026-12-13T09:38:24+00:00"
       },
       "olusturma": "2026-12-13T09:38:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -939,7 +1074,7 @@ window.KE_DATA = {
         "tarih": "2026-12-13T09:38:24+00:00"
       },
       "olusturma": "2026-12-13T09:38:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -1004,7 +1139,7 @@ window.KE_DATA = {
         "tarih": "2026-12-12T16:59:08+00:00"
       },
       "olusturma": "2026-12-12T16:59:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -1074,7 +1209,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-12-11T07:21:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -1090,8 +1225,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 78,
-      "kiloKg": 15,
-      "kiloKgMax": 20,
+      "kiloKg": 15.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -1142,7 +1277,7 @@ window.KE_DATA = {
         "tarih": "2026-12-10T13:02:42+00:00"
       },
       "olusturma": "2026-12-10T13:02:42+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -1208,10 +1343,12 @@ window.KE_DATA = {
         "tarih": "2026-12-10T06:32:52+00:00"
       },
       "olusturma": "2026-12-10T06:32:52+00:00",
-      "guncelleme": "2026-12-21T11:02:44+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "leon sokak kedisi saklambaç oynamaya bayılan, sevgi dolu bir yakışıklı! en büyük keyfi sere serpe uyumak, bol bol sevilmek ve sevginin tadını çıkarmak. sakin huylu, kendine has karakteriyle insanın kalbini sıcacık yapan, dünya tatlısı bir oğlan. oyuncu sevecen sakin"
+      "arama": "leon sokak kedisi saklambaç oynamaya bayılan, sevgi dolu bir yakışıklı! en büyük keyfi sere serpe uyumak, bol bol sevilmek ve sevginin tadını çıkarmak. sakin huylu, kendine has karakteriyle insanın kalbini sıcacık yapan, dünya tatlısı bir oğlan. oyuncu sevecen sakin",
+      "aramaEn": "leon domestic cat a handsome boy full of love who loves playing hide-and-seek! his greatest joy is sleeping comfortably, being loved, and enjoying affection. a sweet boy with a calm temperament and a unique personality that warms your heart. playful affectionate calm"
     },
     {
       "id": "kopek-lili-a5389a",
@@ -1222,8 +1359,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": null,
@@ -1280,7 +1417,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-12-08T11:20:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -1296,8 +1433,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 14,
-      "kiloKgMax": 20,
+      "kiloKg": 14.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -1346,7 +1483,7 @@ window.KE_DATA = {
         "tarih": "2026-12-08T05:15:56+00:00"
       },
       "olusturma": "2026-12-08T05:15:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -1412,10 +1549,12 @@ window.KE_DATA = {
         "tarih": "2026-12-07T10:59:58+00:00"
       },
       "olusturma": "2026-12-07T10:59:58+00:00",
-      "guncelleme": "2026-12-21T11:04:52+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
+      "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
-      "arama": "umut sokak kedisi umut 4 aylık erkek bir kedi. i̇nanılmaz sevecen, diğer kedilerle sosyal, iyi huylu ve sevgi dolu bir yavru. görme engelli olmasına rağmen bulunduğu ortama alışıp evin düzenini öğrendiğinde adeta gören bir kedi gibi hareket edebiliyor; oyun oynamasına, koşmasına ve mutlu bir hayat sürmesine engel olmuyor. kısırlaştırma şartıyla sahiplendirilecektir. görme engelli. sevecen sosyal oyuncu"
+      "arama": "umut sokak kedisi umut 4 aylık erkek bir kedi. i̇nanılmaz sevecen, diğer kedilerle sosyal, iyi huylu ve sevgi dolu bir yavru. görme engelli olmasına rağmen bulunduğu ortama alışıp evin düzenini öğrendiğinde adeta gören bir kedi gibi hareket edebiliyor; oyun oynamasına, koşmasına ve mutlu bir hayat sürmesine engel olmuyor. kısırlaştırma şartıyla sahiplendirilecektir. görme engelli. sevecen sosyal oyuncu",
+      "aramaEn": "umut domestic shorthair umut is a 4-month-old male kitten. he is incredibly affectionate, social with other cats, good-natured, and full of love. despite being visually impaired, once he gets used to his environment and learns the layout of the home, he moves just like a cat that can see; it does not stop him from playing, running, and living a happy life. he will be adopted out on the condition of neutering. visually impaired. affectionate social playful"
     },
     {
       "id": "kopek-izzie-fa2f7f",
@@ -1426,8 +1565,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 12,
-      "kiloKg": 4,
-      "kiloKgMax": 8,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": null,
@@ -1476,7 +1615,7 @@ window.KE_DATA = {
         "tarih": "2026-12-07T08:21:19+00:00"
       },
       "olusturma": "2026-12-07T08:21:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -1542,7 +1681,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-12-06T07:02:55+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -1558,8 +1697,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Terrier melezi",
       "yasAy": 60,
-      "kiloKg": 4,
-      "kiloKgMax": 8,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
       "boyut": "kucuk",
       "renk": "Beyaz",
       "kisir": true,
@@ -1602,7 +1741,7 @@ window.KE_DATA = {
         "tarih": "2026-12-05T09:20:45+00:00"
       },
       "olusturma": "2026-12-05T09:20:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
       "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
@@ -1668,7 +1807,7 @@ window.KE_DATA = {
         "tarih": "2026-12-05T06:55:13+00:00"
       },
       "olusturma": "2026-12-05T06:55:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -1684,8 +1823,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Terrier melezi",
       "yasAy": 66,
-      "kiloKg": 4,
-      "kiloKgMax": 8,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -1728,7 +1867,7 @@ window.KE_DATA = {
         "tarih": "2026-12-04T08:23:56+00:00"
       },
       "olusturma": "2026-12-04T08:23:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -1793,7 +1932,7 @@ window.KE_DATA = {
         "tarih": "2026-12-04T07:47:01+00:00"
       },
       "olusturma": "2026-12-04T07:47:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -1852,7 +1991,7 @@ window.KE_DATA = {
         "tarih": "2026-12-03T16:23:16+00:00"
       },
       "olusturma": "2026-12-03T16:23:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -1911,7 +2050,7 @@ window.KE_DATA = {
         "tarih": "2026-12-03T16:23:16+00:00"
       },
       "olusturma": "2026-12-03T16:23:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -1927,8 +2066,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Terrier",
       "yasAy": 30,
-      "kiloKg": 4,
-      "kiloKgMax": 7,
+      "kiloKg": 4.0,
+      "kiloKgMax": 7.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -1974,7 +2113,7 @@ window.KE_DATA = {
         "tarih": "2026-12-03T14:46:22+00:00"
       },
       "olusturma": "2026-12-03T14:46:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -2039,10 +2178,12 @@ window.KE_DATA = {
         "tarih": "2026-12-03T13:56:00+00:00"
       },
       "olusturma": "2026-12-03T13:56:00+00:00",
-      "guncelleme": "2026-12-21T11:03:55+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
+      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "lazlo scottish fold ciddi bakışlarının arkasında yumuşacık huylu, ürkek, bir yere ait olma hissini tekrar yaşadığında ortaya çıkacak o muhteşem karakterini merakla beklediğimiz lazlo, toplu yaşam alanına uyum sağlayamayan hassas çocuklardan biri. onu güvende hissettirip çok sevecek yuvasını arıyor. sevecen çekingen"
+      "arama": "lazlo scottish fold ciddi bakışlarının arkasında yumuşacık huylu, ürkek, bir yere ait olma hissini tekrar yaşadığında ortaya çıkacak o muhteşem karakterini merakla beklediğimiz lazlo, toplu yaşam alanına uyum sağlayamayan hassas çocuklardan biri. onu güvende hissettirip çok sevecek yuvasını arıyor. sevecen çekingen",
+      "aramaEn": "lazlo scottish fold behind his serious look lies a soft-natured, shy boy. lazlo is one of our sensitive cats who struggles in a communal shelter environment. he is looking for a loving home where he can feel safe and show his true wonderful character. affectionate shy"
     },
     {
       "id": "kopek-minnie-2ab413",
@@ -2104,7 +2245,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-12-01T16:38:18+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -2172,7 +2313,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-12-01T12:51:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -2240,7 +2381,7 @@ window.KE_DATA = {
         "tarih": "2026-12-01T10:14:19+00:00"
       },
       "olusturma": "2026-12-01T10:14:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -2304,7 +2445,7 @@ window.KE_DATA = {
         "tarih": "2026-11-30T15:12:55+00:00"
       },
       "olusturma": "2026-11-30T15:12:55+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -2363,7 +2504,7 @@ window.KE_DATA = {
         "tarih": "2026-11-30T14:57:34+00:00"
       },
       "olusturma": "2026-11-30T14:57:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -2430,7 +2571,7 @@ window.KE_DATA = {
         "tarih": "2026-11-30T12:59:05+00:00"
       },
       "olusturma": "2026-11-30T12:59:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "10 yaşında",
       "yasMetniEn": "10 years old",
       "yasGrubu": "kidemli",
@@ -2446,8 +2587,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 12,
-      "kiloKgMax": 16,
+      "kiloKg": 12.0,
+      "kiloKgMax": 16.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -2496,7 +2637,7 @@ window.KE_DATA = {
         "tarih": "2026-11-29T16:54:09+00:00"
       },
       "olusturma": "2026-11-29T16:54:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -2561,10 +2702,12 @@ window.KE_DATA = {
         "tarih": "2026-11-29T08:38:44+00:00"
       },
       "olusturma": "2026-11-29T08:38:44+00:00",
-      "guncelleme": "2026-12-21T11:07:17+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "wontonton exotic shorthair wontonton, şaşkın bakışlı, mantı suratlı tatlılık abidesi bir oğlan. uyumlu, sakin bir kedi. ömürlük yuvasını arıyor. 2 yaşlarında, erkek ve kısır. sakin sevecen"
+      "arama": "wontonton exotic shorthair wontonton, şaşkın bakışlı, mantı suratlı tatlılık abidesi bir oğlan. uyumlu, sakin bir kedi. ömürlük yuvasını arıyor. 2 yaşlarında, erkek ve kısır. sakin sevecen",
+      "aramaEn": "wontonton exotic shorthair wontonton is a sweet boy with a bewildered look and chubby cheeks. he is a harmonious, calm cat looking for his forever home. he is around 2 years old, male, and neutered. calm affectionate"
     },
     {
       "id": "kopek-zuko-3bd8a7",
@@ -2628,7 +2771,7 @@ window.KE_DATA = {
         "tarih": "2026-11-28T16:37:41+00:00"
       },
       "olusturma": "2026-11-28T16:37:41+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -2644,8 +2787,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Pug",
       "yasAy": 78,
-      "kiloKg": 6,
-      "kiloKgMax": 10,
+      "kiloKg": 6.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": null,
@@ -2701,7 +2844,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-28T10:17:42+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -2765,7 +2908,7 @@ window.KE_DATA = {
         "tarih": "2026-11-28T08:20:46+00:00"
       },
       "olusturma": "2026-11-28T08:20:46+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -2781,8 +2924,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 24,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -2835,7 +2978,7 @@ window.KE_DATA = {
         "tarih": "2026-11-27T16:57:06+00:00"
       },
       "olusturma": "2026-11-27T16:57:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -2900,7 +3043,7 @@ window.KE_DATA = {
         "tarih": "2026-11-27T14:44:13+00:00"
       },
       "olusturma": "2026-11-27T14:44:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -2965,7 +3108,7 @@ window.KE_DATA = {
         "tarih": "2026-11-27T14:44:13+00:00"
       },
       "olusturma": "2026-11-27T14:44:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -3030,7 +3173,7 @@ window.KE_DATA = {
         "tarih": "2026-11-27T14:44:13+00:00"
       },
       "olusturma": "2026-11-27T14:44:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -3098,7 +3241,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-27T09:27:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -3165,7 +3308,7 @@ window.KE_DATA = {
         "tarih": "2026-11-26T14:00:01+00:00"
       },
       "olusturma": "2026-11-26T14:00:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -3228,7 +3371,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-26T13:15:31+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -3244,8 +3387,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 60,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -3296,7 +3439,7 @@ window.KE_DATA = {
         "tarih": "2026-11-26T07:47:49+00:00"
       },
       "olusturma": "2026-11-26T07:47:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
       "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
@@ -3312,8 +3455,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 36,
-      "kiloKg": 6,
-      "kiloKgMax": 10,
+      "kiloKg": 6.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -3364,7 +3507,7 @@ window.KE_DATA = {
         "tarih": "2026-11-25T17:28:24+00:00"
       },
       "olusturma": "2026-11-25T17:28:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -3429,7 +3572,7 @@ window.KE_DATA = {
         "tarih": "2026-11-25T09:14:32+00:00"
       },
       "olusturma": "2026-11-25T09:14:32+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -3445,8 +3588,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 24,
-      "kiloKg": 4,
-      "kiloKgMax": 8,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": null,
@@ -3497,7 +3640,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-25T08:57:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -3562,7 +3705,7 @@ window.KE_DATA = {
         "tarih": "2026-11-24T12:31:40+00:00"
       },
       "olusturma": "2026-11-24T12:31:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -3632,7 +3775,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-24T07:43:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "10 aylık",
       "yasMetniEn": "10 months old",
       "yasGrubu": "yavru",
@@ -3648,8 +3791,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": null,
@@ -3698,7 +3841,7 @@ window.KE_DATA = {
         "tarih": "2026-11-23T07:59:50+00:00"
       },
       "olusturma": "2026-11-23T07:59:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -3764,7 +3907,7 @@ window.KE_DATA = {
         "tarih": "2026-11-22T16:15:03+00:00"
       },
       "olusturma": "2026-11-22T16:15:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -3829,7 +3972,7 @@ window.KE_DATA = {
         "tarih": "2026-11-21T13:02:04+00:00"
       },
       "olusturma": "2026-11-21T13:02:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -3845,8 +3988,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 14,
-      "kiloKgMax": 18,
+      "kiloKg": 14.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -3895,7 +4038,7 @@ window.KE_DATA = {
         "tarih": "2026-11-20T11:41:24+00:00"
       },
       "olusturma": "2026-11-20T11:41:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -3962,7 +4105,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-20T06:00:10+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -3978,8 +4121,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Melez",
       "yasAy": 36,
-      "kiloKg": 15,
-      "kiloKgMax": 20,
+      "kiloKg": 15.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -4034,7 +4177,7 @@ window.KE_DATA = {
         "tarih": "2026-11-19T14:00:37+00:00"
       },
       "olusturma": "2026-11-19T14:00:37+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -4050,8 +4193,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Pekingese",
       "yasAy": 36,
-      "kiloKg": 3,
-      "kiloKgMax": 6,
+      "kiloKg": 3.0,
+      "kiloKgMax": 6.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": false,
@@ -4097,7 +4240,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-19T12:54:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -4162,7 +4305,7 @@ window.KE_DATA = {
         "tarih": "2026-11-19T10:40:57+00:00"
       },
       "olusturma": "2026-11-19T10:40:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -4227,7 +4370,7 @@ window.KE_DATA = {
         "tarih": "2026-11-18T16:36:01+00:00"
       },
       "olusturma": "2026-11-18T16:36:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -4295,7 +4438,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-17T09:13:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -4353,7 +4496,7 @@ window.KE_DATA = {
         "tarih": "2026-11-16T18:24:53+00:00"
       },
       "olusturma": "2026-11-16T18:24:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -4411,7 +4554,7 @@ window.KE_DATA = {
         "tarih": "2026-11-16T18:24:53+00:00"
       },
       "olusturma": "2026-11-16T18:24:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -4469,10 +4612,12 @@ window.KE_DATA = {
         "tarih": "2026-11-16T18:24:53+00:00"
       },
       "olusturma": "2026-11-16T18:24:53+00:00",
-      "guncelleme": "2026-12-21T11:10:45+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
+      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "yavru 3 tekir henüz küçücük üç yavrumuz görme engelli. hayata dezavantajlı başladılar ama gelecekleri sizin sevginizle değişebilir. belki yüzünüzü hiç göremeyecekler ama sesinizi tanıyacak, sevginizi hissedecek ve size tüm kalpleriyle bağlanacaklar. onların gözleri olamasanız da dünyaları olabilirsiniz. görme engelli."
+      "arama": "yavru 3 tekir henüz küçücük üç yavrumuz görme engelli. hayata dezavantajlı başladılar ama gelecekleri sizin sevginizle değişebilir. belki yüzünüzü hiç göremeyecekler ama sesinizi tanıyacak, sevginizi hissedecek ve size tüm kalpleriyle bağlanacaklar. onların gözleri olamasanız da dünyaları olabilirsiniz. görme engelli.",
+      "aramaEn": "yavru 3 tabby our three tiny kittens are visually impaired. they started life at a disadvantage, but their future can change with your love. they may never see your face, but they will recognize your voice, feel your love, and bond with you with all their hearts. even if you cannot be their eyes, you can be their world. visually impaired."
     },
     {
       "id": "kopek-salsa-9a81d7",
@@ -4531,7 +4676,7 @@ window.KE_DATA = {
         "tarih": "2026-11-16T12:31:58+00:00"
       },
       "olusturma": "2026-11-16T12:31:58+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -4547,8 +4692,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 3,
-      "kiloKg": 3,
-      "kiloKgMax": 6,
+      "kiloKg": 3.0,
+      "kiloKgMax": 6.0,
       "boyut": "orta",
       "renk": null,
       "kisir": false,
@@ -4597,7 +4742,7 @@ window.KE_DATA = {
         "tarih": "2026-11-16T11:53:20+00:00"
       },
       "olusturma": "2026-11-16T11:53:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -4613,8 +4758,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Husky",
       "yasAy": 36,
-      "kiloKg": 16,
-      "kiloKgMax": 22,
+      "kiloKg": 16.0,
+      "kiloKgMax": 22.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -4664,7 +4809,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-14T12:12:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -4733,7 +4878,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-13T18:19:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -4749,8 +4894,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 12,
-      "kiloKgMax": 17,
+      "kiloKg": 12.0,
+      "kiloKgMax": 17.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -4803,7 +4948,7 @@ window.KE_DATA = {
         "tarih": "2026-11-13T14:11:04+00:00"
       },
       "olusturma": "2026-11-13T14:11:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -4869,7 +5014,7 @@ window.KE_DATA = {
         "tarih": "2026-11-12T19:04:43+00:00"
       },
       "olusturma": "2026-11-12T19:04:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "9 aylık",
       "yasMetniEn": "9 months old",
       "yasGrubu": "yavru",
@@ -4927,7 +5072,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-12T11:29:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -4994,7 +5139,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-11T17:40:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -5064,7 +5209,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-11T16:10:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -5080,8 +5225,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": null,
@@ -5134,7 +5279,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-11T10:55:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -5200,7 +5345,7 @@ window.KE_DATA = {
         "tarih": "2026-11-10T16:31:37+00:00"
       },
       "olusturma": "2026-11-10T16:31:37+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -5268,7 +5413,7 @@ window.KE_DATA = {
         "tarih": "2026-11-09T15:29:42+00:00"
       },
       "olusturma": "2026-11-09T15:29:42+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -5284,8 +5429,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 6,
-      "kiloKgMax": 10,
+      "kiloKg": 6.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -5342,7 +5487,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-08T17:18:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -5410,7 +5555,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-08T12:47:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -5471,7 +5616,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-07T10:09:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -5532,7 +5677,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-07T10:09:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -5593,7 +5738,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-07T10:09:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -5652,7 +5797,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-07T10:09:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -5722,7 +5867,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-07T08:09:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "9 aylık",
       "yasMetniEn": "9 months old",
       "yasGrubu": "yavru",
@@ -5738,8 +5883,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -5792,7 +5937,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-06T08:39:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -5860,7 +6005,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-05T19:06:48+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -5876,8 +6021,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Cocker Spaniel",
       "yasAy": 24,
-      "kiloKg": 8,
-      "kiloKgMax": 12,
+      "kiloKg": 8.0,
+      "kiloKgMax": 12.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -5927,7 +6072,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-05T12:17:41+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -5992,7 +6137,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-04T15:53:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -6008,8 +6153,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Maltese Terrier",
       "yasAy": 42,
-      "kiloKg": 3,
-      "kiloKgMax": 7,
+      "kiloKg": 3.0,
+      "kiloKgMax": 7.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -6061,7 +6206,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-04T13:23:47+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -6130,7 +6275,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-11-04T07:39:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -6197,7 +6342,7 @@ window.KE_DATA = {
         "tarih": "2026-11-03T13:47:15+00:00"
       },
       "olusturma": "2026-11-03T13:47:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -6213,8 +6358,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "German Shorthaired Pointer",
       "yasAy": 42,
-      "kiloKg": 24,
-      "kiloKgMax": 29,
+      "kiloKg": 24.0,
+      "kiloKgMax": 29.0,
       "boyut": "buyuk",
       "renk": null,
       "kisir": true,
@@ -6269,7 +6414,7 @@ window.KE_DATA = {
         "tarih": "2026-11-03T06:46:02+00:00"
       },
       "olusturma": "2026-11-03T06:46:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -6332,7 +6477,7 @@ window.KE_DATA = {
         "tarih": "2026-11-02T11:27:01+00:00"
       },
       "olusturma": "2026-11-02T11:27:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -6348,8 +6493,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Terrier",
       "yasAy": 36,
-      "kiloKg": 13,
-      "kiloKgMax": 18,
+      "kiloKg": 13.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -6397,7 +6542,7 @@ window.KE_DATA = {
         "tarih": "2026-11-01T13:21:14+00:00"
       },
       "olusturma": "2026-11-01T13:21:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -6455,7 +6600,7 @@ window.KE_DATA = {
         "tarih": "2026-11-01T08:58:09+00:00"
       },
       "olusturma": "2026-11-01T08:58:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -6513,7 +6658,7 @@ window.KE_DATA = {
         "tarih": "2026-11-01T08:58:09+00:00"
       },
       "olusturma": "2026-11-01T08:58:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -6529,8 +6674,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Airedale Terrier",
       "yasAy": 30,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -6580,7 +6725,7 @@ window.KE_DATA = {
         "tarih": "2026-10-31T12:54:03+00:00"
       },
       "olusturma": "2026-10-31T12:54:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -6596,8 +6741,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Terrier",
       "yasAy": 21,
-      "kiloKg": 4,
-      "kiloKgMax": 8,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -6645,7 +6790,7 @@ window.KE_DATA = {
         "tarih": "2026-10-31T07:31:24+00:00"
       },
       "olusturma": "2026-10-31T07:31:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -6701,10 +6846,12 @@ window.KE_DATA = {
         "tarih": "2026-10-29T11:19:23+00:00"
       },
       "olusturma": "2026-10-29T11:19:23+00:00",
-      "guncelleme": "2026-12-21T11:12:03+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
+      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "i̇simsiz tekir sokağa kulübesiyle atılan bir can daha… ne kadar bekledi bilmiyoruz. belki de onu bırakanların geri döneceğini sandı. oysa küçücük kalbi, hayatının bir anda neden değiştiğini hiç anlayamıyor. sahiplenmek, ömür boyu sorumluluk almaktır. yavrumuza ömür boyu yuva olmak için bize ulaşabilirsiniz."
+      "arama": "i̇simsiz tekir sokağa kulübesiyle atılan bir can daha… ne kadar bekledi bilmiyoruz. belki de onu bırakanların geri döneceğini sandı. oysa küçücük kalbi, hayatının bir anda neden değiştiğini hiç anlayamıyor. sahiplenmek, ömür boyu sorumluluk almaktır. yavrumuza ömür boyu yuva olmak için bize ulaşabilirsiniz.",
+      "aramaEn": "i̇simsiz tabby another sweet soul abandoned on the street with its shelter… we don't know how long it waited, perhaps thinking those who left would return. yet its little heart cannot comprehend why life changed so suddenly. adoption is a lifelong commitment. reach out to us to offer a forever home to this kitten."
     },
     {
       "id": "kopek-bati-c2758f",
@@ -6715,8 +6862,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "West Highland White Terrier",
       "yasAy": 54,
-      "kiloKg": 6,
-      "kiloKgMax": 10,
+      "kiloKg": 6.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -6770,7 +6917,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-29T07:07:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -6832,7 +6979,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-28T14:57:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -6896,7 +7043,7 @@ window.KE_DATA = {
         "tarih": "2026-10-27T07:23:21+00:00"
       },
       "olusturma": "2026-10-27T07:23:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -6912,8 +7059,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Chow Chow - Terrier Melezi",
       "yasAy": 21,
-      "kiloKg": 12,
-      "kiloKgMax": 17,
+      "kiloKg": 12.0,
+      "kiloKgMax": 17.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -6969,7 +7116,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-27T06:42:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -7039,7 +7186,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-26T16:46:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 aylık",
       "yasMetniEn": "5 months old",
       "yasGrubu": "yavru",
@@ -7112,7 +7259,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-26T13:07:42+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7177,7 +7324,7 @@ window.KE_DATA = {
         "tarih": "2026-10-26T10:24:22+00:00"
       },
       "olusturma": "2026-10-26T10:24:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7247,7 +7394,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-25T06:16:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7263,8 +7410,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Golden Retriever melezi",
       "yasAy": 24,
-      "kiloKg": 15,
-      "kiloKgMax": 20,
+      "kiloKg": 15.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -7313,7 +7460,7 @@ window.KE_DATA = {
         "tarih": "2026-10-25T05:59:08+00:00"
       },
       "olusturma": "2026-10-25T05:59:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7379,7 +7526,7 @@ window.KE_DATA = {
         "tarih": "2026-10-24T08:07:54+00:00"
       },
       "olusturma": "2026-10-24T08:07:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "10 yaşında",
       "yasMetniEn": "10 years old",
       "yasGrubu": "kidemli",
@@ -7443,7 +7590,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-23T16:13:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -7459,7 +7606,7 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Maltese",
       "yasAy": 36,
-      "kiloKg": 4,
+      "kiloKg": 4.0,
       "kiloKgMax": null,
       "boyut": "kucuk",
       "renk": null,
@@ -7511,7 +7658,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-23T12:38:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -7571,10 +7718,12 @@ window.KE_DATA = {
         "tarih": "2026-10-23T06:33:50+00:00"
       },
       "olusturma": "2026-10-23T06:33:50+00:00",
-      "guncelleme": "2026-12-21T11:13:05+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 aylık",
+      "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
-      "arama": "aysu aysu, gözü çok kötü haldeyken bir gönüllü tarafından bulunup iyileştirildi. şu an keyfi gayet yerinde, insanlara bayılıyor ve kendini sevdirmek için koşarak geliyor. kedilere ise hâlâ alışmaya çalışıyor. gözü çok kötü haldeyken bulunup iyileştirildi. sevecen"
+      "arama": "aysu aysu, gözü çok kötü haldeyken bir gönüllü tarafından bulunup iyileştirildi. şu an keyfi gayet yerinde, insanlara bayılıyor ve kendini sevdirmek için koşarak geliyor. kedilere ise hâlâ alışmaya çalışıyor. gözü çok kötü haldeyken bulunup iyileştirildi. sevecen",
+      "aramaEn": "aysu aysu was rescued by a volunteer with a severe eye condition and has been fully healed. now feeling great, she absolutely loves people and eagerly runs over to get affection. she is still getting used to other cats. she was found with a severe eye condition and has been healed. affectionate"
     },
     {
       "id": "kopek-joy-f2fbae",
@@ -7635,7 +7784,7 @@ window.KE_DATA = {
         "tarih": "2026-10-22T14:55:41+00:00"
       },
       "olusturma": "2026-10-22T14:55:41+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -7697,7 +7846,7 @@ window.KE_DATA = {
         "tarih": "2026-10-22T11:46:54+00:00"
       },
       "olusturma": "2026-10-22T11:46:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7767,7 +7916,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-21T13:42:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7830,7 +7979,7 @@ window.KE_DATA = {
         "tarih": "2026-10-20T15:28:36+00:00"
       },
       "olusturma": "2026-10-20T15:28:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -7894,7 +8043,7 @@ window.KE_DATA = {
         "tarih": "2026-10-20T09:58:33+00:00"
       },
       "olusturma": "2026-10-20T09:58:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -7950,7 +8099,7 @@ window.KE_DATA = {
         "tarih": "2026-10-19T19:11:50+00:00"
       },
       "olusturma": "2026-10-19T19:11:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -8016,7 +8165,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-19T14:40:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -8078,7 +8227,7 @@ window.KE_DATA = {
         "tarih": "2026-10-18T17:19:38+00:00"
       },
       "olusturma": "2026-10-18T17:19:38+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -8148,7 +8297,7 @@ window.KE_DATA = {
         "tarih": "2026-10-18T08:53:53+00:00"
       },
       "olusturma": "2026-10-18T08:53:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -8212,7 +8361,7 @@ window.KE_DATA = {
         "tarih": "2026-10-16T13:29:38+00:00"
       },
       "olusturma": "2026-10-16T13:29:38+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -8272,7 +8421,7 @@ window.KE_DATA = {
         "tarih": "2026-10-16T05:46:33+00:00"
       },
       "olusturma": "2026-10-16T05:46:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -8338,7 +8487,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-15T16:11:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -8354,7 +8503,7 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": null,
       "yasAy": 36,
-      "kiloKg": 12,
+      "kiloKg": 12.0,
       "kiloKgMax": null,
       "boyut": "kucuk",
       "renk": null,
@@ -8410,7 +8559,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-15T07:35:25+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -8426,7 +8575,7 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Maltese Terrier",
       "yasAy": 8,
-      "kiloKg": 5,
+      "kiloKg": 5.0,
       "kiloKgMax": null,
       "boyut": "kucuk",
       "renk": null,
@@ -8479,7 +8628,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-14T14:07:35+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -8543,7 +8692,7 @@ window.KE_DATA = {
         "tarih": "2026-10-14T08:39:12+00:00"
       },
       "olusturma": "2026-10-14T08:39:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 aylık",
       "yasMetniEn": "5 months old",
       "yasGrubu": "yavru",
@@ -8607,7 +8756,7 @@ window.KE_DATA = {
         "tarih": "2026-10-14T04:29:52+00:00"
       },
       "olusturma": "2026-10-14T04:29:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -8671,7 +8820,7 @@ window.KE_DATA = {
         "tarih": "2026-10-13T11:55:22+00:00"
       },
       "olusturma": "2026-10-13T11:55:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7,5 yaşında",
       "yasMetniEn": "7.5 years old",
       "yasGrubu": "kidemli",
@@ -8735,7 +8884,7 @@ window.KE_DATA = {
         "tarih": "2026-10-13T09:38:03+00:00"
       },
       "olusturma": "2026-10-13T09:38:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -8805,7 +8954,7 @@ window.KE_DATA = {
         "tarih": "2026-10-12T16:31:03+00:00"
       },
       "olusturma": "2026-10-12T16:31:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -8871,7 +9020,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-11T13:15:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -8943,7 +9092,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-11T13:04:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -9003,7 +9152,7 @@ window.KE_DATA = {
         "tarih": "2026-10-09T16:58:58+00:00"
       },
       "olusturma": "2026-10-09T16:58:58+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -9067,7 +9216,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-09T16:15:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -9127,7 +9276,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-09T14:09:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -9191,7 +9340,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-09T12:07:41+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -9255,7 +9404,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-09T10:05:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -9319,7 +9468,7 @@ window.KE_DATA = {
         "tarih": "2026-10-08T08:40:44+00:00"
       },
       "olusturma": "2026-10-08T08:40:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -9383,7 +9532,7 @@ window.KE_DATA = {
         "tarih": "2026-10-07T08:15:15+00:00"
       },
       "olusturma": "2026-10-07T08:15:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -9440,7 +9589,7 @@ window.KE_DATA = {
         "tarih": "2026-10-06T15:14:19+00:00"
       },
       "olusturma": "2026-10-06T15:14:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -9508,7 +9657,7 @@ window.KE_DATA = {
         "tarih": "2026-10-06T09:28:49+00:00"
       },
       "olusturma": "2026-10-06T09:28:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -9572,7 +9721,7 @@ window.KE_DATA = {
         "tarih": "2026-10-05T14:45:40+00:00"
       },
       "olusturma": "2026-10-05T14:45:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -9638,7 +9787,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-05T08:14:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -9706,7 +9855,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-03T11:48:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -9765,7 +9914,7 @@ window.KE_DATA = {
         "tarih": "2026-10-02T12:43:25+00:00"
       },
       "olusturma": "2026-10-02T12:43:25+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -9833,7 +9982,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-02T12:05:32+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -9905,7 +10054,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-10-01T16:58:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -9969,7 +10118,7 @@ window.KE_DATA = {
         "tarih": "2026-10-01T12:10:27+00:00"
       },
       "olusturma": "2026-10-01T12:10:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -10035,7 +10184,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-30T12:36:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -10099,7 +10248,7 @@ window.KE_DATA = {
         "tarih": "2026-09-29T09:50:45+00:00"
       },
       "olusturma": "2026-09-29T09:50:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -10165,7 +10314,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-28T16:15:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -10229,7 +10378,7 @@ window.KE_DATA = {
         "tarih": "2026-09-28T10:46:52+00:00"
       },
       "olusturma": "2026-09-28T10:46:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -10297,7 +10446,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-27T16:16:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -10359,7 +10508,7 @@ window.KE_DATA = {
         "tarih": "2026-09-27T05:42:20+00:00"
       },
       "olusturma": "2026-09-27T05:42:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7,5 yaşında",
       "yasMetniEn": "7.5 years old",
       "yasGrubu": "kidemli",
@@ -10423,7 +10572,7 @@ window.KE_DATA = {
         "tarih": "2026-09-26T06:10:17+00:00"
       },
       "olusturma": "2026-09-26T06:10:17+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -10489,7 +10638,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-25T10:04:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -10553,7 +10702,7 @@ window.KE_DATA = {
         "tarih": "2026-09-23T16:05:13+00:00"
       },
       "olusturma": "2026-09-23T16:05:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -10621,7 +10770,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-23T08:28:29+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -10683,10 +10832,12 @@ window.KE_DATA = {
         "tarih": "2026-09-22T11:40:06+00:00"
       },
       "olusturma": "2026-09-22T11:40:06+00:00",
-      "guncelleme": "2026-12-21T11:14:20+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "lokum lokum, doğu barınağından geldi ve 5 aydır yuva bekliyor. biri onu sevsin diye herkesin gözünün içine bakıyor. geçmişinde neler yaşadı bilmiyoruz ama artık onun için yeni bir sayfa açılsın istiyoruz. 2 yaşlarında, erkek ve kısır. sevecen"
+      "arama": "lokum lokum, doğu barınağından geldi ve 5 aydır yuva bekliyor. biri onu sevsin diye herkesin gözünün içine bakıyor. geçmişinde neler yaşadı bilmiyoruz ama artık onun için yeni bir sayfa açılsın istiyoruz. 2 yaşlarında, erkek ve kısır. sevecen",
+      "aramaEn": "lokum lokum came from an eastern shelter and has been waiting for a home for 5 months. he looks into everyone's eyes hoping someone will love him. we don't know what he went through in his past, but we want to open a new chapter for him. he is around 2 years old, male, and neutered. affectionate"
     },
     {
       "id": "kopek-vita-d85956",
@@ -10743,7 +10894,7 @@ window.KE_DATA = {
         "tarih": "2026-09-21T09:40:52+00:00"
       },
       "olusturma": "2026-09-21T09:40:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -10811,7 +10962,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-18T08:49:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -10875,7 +11026,7 @@ window.KE_DATA = {
         "tarih": "2026-09-17T06:57:53+00:00"
       },
       "olusturma": "2026-09-17T06:57:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -10939,7 +11090,7 @@ window.KE_DATA = {
         "tarih": "2026-09-17T06:57:53+00:00"
       },
       "olusturma": "2026-09-17T06:57:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -11007,7 +11158,7 @@ window.KE_DATA = {
         "tarih": "2026-09-16T14:09:23+00:00"
       },
       "olusturma": "2026-09-16T14:09:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -11075,7 +11226,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-16T04:19:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -11141,7 +11292,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-15T12:28:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -11209,7 +11360,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-14T08:37:39+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -11273,7 +11424,7 @@ window.KE_DATA = {
         "tarih": "2026-09-13T11:36:13+00:00"
       },
       "olusturma": "2026-09-13T11:36:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -11337,7 +11488,7 @@ window.KE_DATA = {
         "tarih": "2026-09-13T07:59:27+00:00"
       },
       "olusturma": "2026-09-13T07:59:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -11403,7 +11554,7 @@ window.KE_DATA = {
         "tarih": "2026-09-12T08:36:07+00:00"
       },
       "olusturma": "2026-09-12T08:36:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -11467,7 +11618,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-12T08:30:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -11537,7 +11688,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-11T09:55:18+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -11598,7 +11749,7 @@ window.KE_DATA = {
         "tarih": "2026-09-11T08:16:16+00:00"
       },
       "olusturma": "2026-09-11T08:16:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -11665,7 +11816,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-11T06:47:31+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -11681,7 +11832,7 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": null,
       "yasAy": 72,
-      "kiloKg": 20,
+      "kiloKg": 20.0,
       "kiloKgMax": null,
       "boyut": "orta",
       "renk": null,
@@ -11735,7 +11886,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-10T13:45:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 yaşında",
       "yasMetniEn": "6 years old",
       "yasGrubu": "yetiskin",
@@ -11799,7 +11950,7 @@ window.KE_DATA = {
         "tarih": "2026-09-10T12:32:17+00:00"
       },
       "olusturma": "2026-09-10T12:32:17+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -11815,7 +11966,7 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Maltese Terrier",
       "yasAy": 8,
-      "kiloKg": 5,
+      "kiloKg": 5.0,
       "kiloKgMax": null,
       "boyut": "kucuk",
       "renk": null,
@@ -11868,7 +12019,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-10T11:21:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -11938,7 +12089,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-10T08:13:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -12006,7 +12157,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-09T14:47:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -12068,7 +12219,7 @@ window.KE_DATA = {
         "tarih": "2026-09-09T09:22:46+00:00"
       },
       "olusturma": "2026-09-09T09:22:46+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -12136,7 +12287,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-08T14:07:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7,5 yaşında",
       "yasMetniEn": "7.5 years old",
       "yasGrubu": "kidemli",
@@ -12204,7 +12355,7 @@ window.KE_DATA = {
         "tarih": "2026-09-08T08:01:37+00:00"
       },
       "olusturma": "2026-09-08T08:01:37+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -12274,7 +12425,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-07T17:23:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -12335,7 +12486,7 @@ window.KE_DATA = {
         "tarih": "2026-09-07T08:54:49+00:00"
       },
       "olusturma": "2026-09-07T08:54:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -12397,7 +12548,7 @@ window.KE_DATA = {
         "tarih": "2026-09-06T11:24:09+00:00"
       },
       "olusturma": "2026-09-06T11:24:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -12453,7 +12604,7 @@ window.KE_DATA = {
         "tarih": "2026-09-05T06:17:59+00:00"
       },
       "olusturma": "2026-09-05T06:17:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -12521,7 +12672,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-05T04:41:35+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -12589,7 +12740,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-04T14:02:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -12657,7 +12808,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-04T11:05:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -12725,7 +12876,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-03T11:44:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7,5 yaşında",
       "yasMetniEn": "7.5 years old",
       "yasGrubu": "kidemli",
@@ -12789,7 +12940,7 @@ window.KE_DATA = {
         "tarih": "2026-09-03T09:54:40+00:00"
       },
       "olusturma": "2026-09-03T09:54:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
       "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
@@ -12851,7 +13002,7 @@ window.KE_DATA = {
         "tarih": "2026-09-03T08:56:03+00:00"
       },
       "olusturma": "2026-09-03T08:56:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -12908,7 +13059,7 @@ window.KE_DATA = {
         "tarih": "2026-09-02T15:52:17+00:00"
       },
       "olusturma": "2026-09-02T15:52:17+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -12968,7 +13119,7 @@ window.KE_DATA = {
         "tarih": "2026-09-02T09:37:23+00:00"
       },
       "olusturma": "2026-09-02T09:37:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -13032,7 +13183,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-09-02T08:41:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -13090,7 +13241,7 @@ window.KE_DATA = {
         "tarih": "2026-09-01T08:35:17+00:00"
       },
       "olusturma": "2026-09-01T08:35:17+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "9 yaşında",
       "yasMetniEn": "9 years old",
       "yasGrubu": "kidemli",
@@ -13150,7 +13301,7 @@ window.KE_DATA = {
         "tarih": "2026-09-01T07:23:49+00:00"
       },
       "olusturma": "2026-09-01T07:23:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -13206,7 +13357,7 @@ window.KE_DATA = {
         "tarih": "2026-08-31T13:33:54+00:00"
       },
       "olusturma": "2026-08-31T13:33:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -13274,7 +13425,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-31T10:12:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -13333,7 +13484,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-31T06:48:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -13393,7 +13544,7 @@ window.KE_DATA = {
         "tarih": "2026-08-30T12:22:06+00:00"
       },
       "olusturma": "2026-08-30T12:22:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
       "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
@@ -13459,7 +13610,7 @@ window.KE_DATA = {
         "tarih": "2026-08-29T09:21:40+00:00"
       },
       "olusturma": "2026-08-29T09:21:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -13527,7 +13678,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-28T13:40:42+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -13589,7 +13740,7 @@ window.KE_DATA = {
         "tarih": "2026-08-28T09:06:37+00:00"
       },
       "olusturma": "2026-08-28T09:06:37+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 aylık",
       "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
@@ -13661,7 +13812,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-27T13:37:31+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -13725,7 +13876,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-27T11:07:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -13793,7 +13944,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-26T17:56:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -13859,7 +14010,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-26T13:08:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -13925,7 +14076,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-26T07:13:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -13989,7 +14140,7 @@ window.KE_DATA = {
         "tarih": "2026-08-24T12:43:57+00:00"
       },
       "olusturma": "2026-08-24T12:43:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7,5 yaşında",
       "yasMetniEn": "7.5 years old",
       "yasGrubu": "kidemli",
@@ -14057,7 +14208,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-24T10:00:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -14129,7 +14280,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-24T09:14:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -14197,7 +14348,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-23T09:32:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -14264,7 +14415,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-23T07:28:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -14332,7 +14483,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-22T09:42:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -14396,7 +14547,7 @@ window.KE_DATA = {
         "tarih": "2026-08-22T08:24:39+00:00"
       },
       "olusturma": "2026-08-22T08:24:39+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -14412,7 +14563,7 @@ window.KE_DATA = {
       "konum": null,
       "cins": null,
       "yasAy": 18,
-      "kiloKg": 5,
+      "kiloKg": 5.0,
       "kiloKgMax": null,
       "boyut": "kucuk",
       "renk": null,
@@ -14464,7 +14615,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-22T05:21:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -14532,7 +14683,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-21T07:16:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -14600,7 +14751,7 @@ window.KE_DATA = {
         "tarih": "2026-08-20T10:49:19+00:00"
       },
       "olusturma": "2026-08-20T10:49:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -14662,7 +14813,7 @@ window.KE_DATA = {
         "tarih": "2026-08-20T05:50:38+00:00"
       },
       "olusturma": "2026-08-20T05:50:38+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -14726,7 +14877,7 @@ window.KE_DATA = {
         "tarih": "2026-08-17T13:32:12+00:00"
       },
       "olusturma": "2026-08-17T13:32:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -14792,7 +14943,7 @@ window.KE_DATA = {
         "tarih": "2026-08-17T13:15:38+00:00"
       },
       "olusturma": "2026-08-17T13:15:38+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -14856,7 +15007,7 @@ window.KE_DATA = {
         "tarih": "2026-08-17T05:42:35+00:00"
       },
       "olusturma": "2026-08-17T05:42:35+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -14923,7 +15074,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-16T19:49:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -14983,7 +15134,7 @@ window.KE_DATA = {
         "tarih": "2026-08-16T09:19:28+00:00"
       },
       "olusturma": "2026-08-16T09:19:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -15047,7 +15198,7 @@ window.KE_DATA = {
         "tarih": "2026-08-16T05:44:00+00:00"
       },
       "olusturma": "2026-08-16T05:44:00+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
       "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
@@ -15111,7 +15262,7 @@ window.KE_DATA = {
         "tarih": "2026-08-15T12:09:10+00:00"
       },
       "olusturma": "2026-08-15T12:09:10+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 aylık",
       "yasMetniEn": "5 months old",
       "yasGrubu": "yavru",
@@ -15183,7 +15334,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-14T16:12:31+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -15255,7 +15406,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-14T14:09:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -15317,7 +15468,7 @@ window.KE_DATA = {
         "tarih": "2026-08-13T10:55:54+00:00"
       },
       "olusturma": "2026-08-13T10:55:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -15383,7 +15534,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-12T11:53:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -15445,7 +15596,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-08-09T08:09:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -15509,7 +15660,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-08-08T08:03:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -15573,7 +15724,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-08-03T10:59:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -15633,7 +15784,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-08-02T09:30:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -15695,7 +15846,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-28T16:48:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -15755,7 +15906,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-26T07:06:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -15819,7 +15970,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-07-25T09:12:00+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -15883,7 +16034,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-24T07:06:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -15945,7 +16096,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-23T14:46:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -16009,7 +16160,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-22T08:19:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -16073,7 +16224,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-22T07:32:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -16135,7 +16286,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-19T15:00:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -16199,7 +16350,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-19T10:53:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -16267,7 +16418,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-17T06:20:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -16331,7 +16482,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-16T14:13:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -16393,7 +16544,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-15T11:30:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -16453,7 +16604,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-15T10:42:48+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -16523,7 +16674,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-07-14T14:41:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -16581,7 +16732,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-14T10:41:18+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -16641,7 +16792,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-13T13:53:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -16703,7 +16854,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-11T10:49:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -16765,10 +16916,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-10T09:02:49+00:00",
-      "guncelleme": "2026-12-21T11:15:45+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
+      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "korsan korsan, enfeksiyon nedeniyle bir gözünü kaybetti. ama diğer gözüyle hâlâ hayatın tüm güzelliklerini merakla izliyor. oyuncu, sevgi dolu ve insan odaklı minik bir kahraman. henüz çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. bu yüzden ona özenle bakabilecek, güvenli ve sevgi dolu ömürlük yuvasını arıyoruz. enfeksiyon nedeniyle bir gözünü kaybetti. çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. oyuncu sevecen meraklı"
+      "arama": "korsan korsan, enfeksiyon nedeniyle bir gözünü kaybetti. ama diğer gözüyle hâlâ hayatın tüm güzelliklerini merakla izliyor. oyuncu, sevgi dolu ve insan odaklı minik bir kahraman. henüz çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. bu yüzden ona özenle bakabilecek, güvenli ve sevgi dolu ömürlük yuvasını arıyoruz. enfeksiyon nedeniyle bir gözünü kaybetti. çok küçük yaşta ameliyat geçirmek zorunda kaldığı için bağışıklığı biraz hassas. oyuncu sevecen meraklı",
+      "aramaEn": "korsan korsan lost one eye due to an infection, but he still watches all the beauties of life with curiosity through his other eye. he is a playful, affectionate, and human-oriented little hero. because he had to undergo surgery at a very young age, his immune system is a bit delicate. therefore, we are looking for a safe and loving forever home where he can be cared for with devotion. he lost one eye due to an infection. his immune system is a bit delicate because he had to undergo surgery at a very young age. playful affectionate curious"
     },
     {
       "id": "kedi-minik-ef39b8",
@@ -16825,10 +16978,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-09T14:21:36+00:00",
-      "guncelleme": "2026-12-21T11:21:28+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
+      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "minik çok uysal ve minnoş bir yavru. biraz çekingen ancak size güvendiği zaman yanınıza oturup hemen küçücük sesiyle mırıldanmaya başlar. i̇ki gözü de görmüyor fakat ışığı fark edebiliyor. onu ömür boyu sevecek ömürlük yuvasını arıyoruz. i̇ki gözü de görmüyor fakat ışığı fark edebiliyor. uysal çekingen sevecen"
+      "arama": "minik çok uysal ve minnoş bir yavru. biraz çekingen ancak size güvendiği zaman yanınıza oturup hemen küçücük sesiyle mırıldanmaya başlar. i̇ki gözü de görmüyor fakat ışığı fark edebiliyor. onu ömür boyu sevecek ömürlük yuvasını arıyoruz. i̇ki gözü de görmüyor fakat ışığı fark edebiliyor. uysal çekingen sevecen",
+      "aramaEn": "minik a very gentle and sweet kitten. she is a bit shy, but once she trusts you, she sits next to you and starts purring with her tiny voice. she is blind in both eyes but can perceive light. she is looking for a forever home that will love her for a lifetime. she is blind in both eyes but can perceive light. docile shy affectionate"
     },
     {
       "id": "kopek-seri-477c9b",
@@ -16887,7 +17042,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-09T07:53:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -16949,7 +17104,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-08T07:51:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -17011,7 +17166,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-08T06:29:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -17071,10 +17226,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-07T08:05:15+00:00",
-      "guncelleme": "2026-12-21T11:22:35+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
+      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "badem badem kapımıza bırakıldı. i̇lk geldiğinde çok korkaktı ama şu an çok sevgi dolu. diğer kedilerle oyun oynamaya bayılıyor, başka bir kedi gördüğünde oyun oynamak için elinden geleni yapıyor. 2 aylık dişi bir yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sevecen oyuncu"
+      "arama": "badem badem kapımıza bırakıldı. i̇lk geldiğinde çok korkaktı ama şu an çok sevgi dolu. diğer kedilerle oyun oynamaya bayılıyor, başka bir kedi gördüğünde oyun oynamak için elinden geleni yapıyor. 2 aylık dişi bir yavru kedi. kısırlaştırma şartı ile sahiplendirilecektir. sevecen oyuncu",
+      "aramaEn": "badem badem was left at our door. she was very scared when she first arrived, but now she is so full of love. she loves playing with other cats and does everything she can to play whenever she sees one. she is a 2-month-old female kitten. she will be adopted out on the condition of future spaying. affectionate playful"
     },
     {
       "id": "kedi-alice-ca5a9c",
@@ -17129,10 +17286,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-06T10:24:49+00:00",
-      "guncelleme": "2026-12-21T11:26:52+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
+      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "alice tam ısırmalık, tam mıncırmalık bir yavru olan alice, insan sesi duyduğu an kendini sevdirmek için can atıyor. gözleri ışığı algılayabiliyor. sesli oyuncaklara bayılan bir prenses. gözleri ışığı algılayabiliyor. sevecen oyuncu"
+      "arama": "alice tam ısırmalık, tam mıncırmalık bir yavru olan alice, insan sesi duyduğu an kendini sevdirmek için can atıyor. gözleri ışığı algılayabiliyor. sesli oyuncaklara bayılan bir prenses. gözleri ışığı algılayabiliyor. sevecen oyuncu",
+      "aramaEn": "alice alice is an adorable kitten who eager to be petted the moment she hears a human voice. her eyes can perceive light. she is a little princess who loves noisy toys. her eyes can perceive light. affectionate playful"
     },
     {
       "id": "kopek-dorris-34cf8f",
@@ -17195,7 +17354,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-07-05T12:30:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -17257,7 +17416,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-03T13:12:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -17321,7 +17480,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-02T13:54:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -17385,7 +17544,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-01T12:04:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -17447,7 +17606,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-01T08:34:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -17509,7 +17668,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-07-01T06:54:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -17573,7 +17732,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-29T06:58:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -17635,7 +17794,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-27T07:25:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -17697,7 +17856,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-26T10:04:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7,5 yaşında",
       "yasMetniEn": "7.5 years old",
       "yasGrubu": "kidemli",
@@ -17759,10 +17918,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-26T09:08:09+00:00",
-      "guncelleme": "2026-12-21T11:24:15+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "susam susam çok tatlı ve alımlı bir prenses. her zaman sevilmek ister ama o an sevemiyorsanız da köşesinde uslu uslu oturup sırasını bekler. şimdi her zaman sevileceği ömürlük yuvasını arıyor. sevecen sakin"
+      "arama": "susam susam çok tatlı ve alımlı bir prenses. her zaman sevilmek ister ama o an sevemiyorsanız da köşesinde uslu uslu oturup sırasını bekler. şimdi her zaman sevileceği ömürlük yuvasını arıyor. sevecen sakin",
+      "aramaEn": "susam susam is a very sweet and charming princess. she always wants to be loved, but if you can't pet her at that moment, she sits quietly in her corner and waits for her turn. she is now looking for a forever home where she will always be loved. affectionate calm"
     },
     {
       "id": "kopek-kiss-0fd079",
@@ -17823,7 +17984,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-06-25T06:59:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "10 aylık",
       "yasMetniEn": "10 months old",
       "yasGrubu": "yavru",
@@ -17893,7 +18054,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-06-24T06:10:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -17955,7 +18116,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-23T10:17:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -18015,7 +18176,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-21T11:09:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -18081,7 +18242,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-21T05:26:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -18143,7 +18304,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-20T11:05:10+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -18205,7 +18366,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-19T07:30:39+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -18267,7 +18428,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-18T09:50:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -18329,7 +18490,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-17T11:38:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -18395,7 +18556,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-17T08:15:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -18455,7 +18616,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-12T14:43:35+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -18515,7 +18676,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-11T07:08:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -18575,7 +18736,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-09T08:40:31+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -18637,7 +18798,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-07T07:45:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -18699,7 +18860,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-06T06:20:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -18759,7 +18920,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-05T13:26:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -18823,7 +18984,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-04T13:37:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -18885,7 +19046,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-04T10:00:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -18945,7 +19106,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-03T07:23:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -19007,7 +19168,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-06-01T12:14:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -19069,7 +19230,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-30T10:50:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -19133,7 +19294,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-28T10:54:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -19199,7 +19360,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-27T09:00:47+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -19259,7 +19420,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-27T08:04:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -19313,7 +19474,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-26T10:44:58+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -19375,7 +19536,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-25T14:33:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -19435,7 +19596,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-25T10:18:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -19497,10 +19658,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-24T07:01:54+00:00",
-      "guncelleme": "2026-12-21T11:28:13+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "köpük sahip bildiği kişiler tarafından terk edilen köpük, ilk geldiğinde çok korkmuş ve günlerce yemek yememişti. bu zorlu günleri atlatan köpük, artık yemek yiyor, oyun oynuyor ve insanlara tekrar güvenmek istiyor. sevdirirken kendinden geçen tatlı bir kedi. oyuncu sevecen"
+      "arama": "köpük sahip bildiği kişiler tarafından terk edilen köpük, ilk geldiğinde çok korkmuş ve günlerce yemek yememişti. bu zorlu günleri atlatan köpük, artık yemek yiyor, oyun oynuyor ve insanlara tekrar güvenmek istiyor. sevdirirken kendinden geçen tatlı bir kedi. oyuncu sevecen",
+      "aramaEn": "köpük abandoned by the people she knew as family, köpük was very scared and didn't eat for days when she first arrived. having overcome those hard days, she is now eating, playing, and eager to trust humans again. she is a sweet cat who thoroughly enjoys being petted. playful affectionate"
     },
     {
       "id": "kedi-thomas-8d0f24",
@@ -19557,10 +19720,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-17T09:45:12+00:00",
-      "guncelleme": "2026-12-21T11:32:43+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "thomas scottish thomas yakışıklılar yakışıklısı bir çocuk. scottish olduğuna bakmayın tam mıncıklanmalık. kedilerle ve köpeklerle uyumu çok iyidir, siz oturduğunuz an kendini sevdirmeye gelir ve sizinle konuşur. sevecen sosyal"
+      "arama": "thomas scottish thomas yakışıklılar yakışıklısı bir çocuk. scottish olduğuna bakmayın tam mıncıklanmalık. kedilerle ve köpeklerle uyumu çok iyidir, siz oturduğunuz an kendini sevdirmeye gelir ve sizinle konuşur. sevecen sosyal",
+      "aramaEn": "thomas scottish thomas is a very handsome boy. don't let his scottish breed fool you, he is super cuddly. he gets along very well with cats and dogs; the moment you sit down, he comes to ask for pets and talks to you. affectionate social"
     },
     {
       "id": "kedi-kova-kardes-1-da2688",
@@ -19619,10 +19784,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-16T08:19:14+00:00",
-      "guncelleme": "2026-12-21T11:25:42+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
+      "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
-      "arama": "kova kardeş 1 anneleri bir iş yerinde doğum yapıp yavrularını biraz büyüttükten sonra orada bırakmış. maalesef orada yaşamaları mümkün olmadığı için yolları bizimle kesişti. bıcır bıcır oyun oynayan, hem birbirleriyle hem oyuncaklarla oynamaya bayılan 5 mükemmel kardeşten biri. kendini sevdiren, hareketli ve çok tatlı bir yavru. yaş mama yiyor, ufaktan kuru mama yemeye de çalışıyor. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen hareketli"
+      "arama": "kova kardeş 1 anneleri bir iş yerinde doğum yapıp yavrularını biraz büyüttükten sonra orada bırakmış. maalesef orada yaşamaları mümkün olmadığı için yolları bizimle kesişti. bıcır bıcır oyun oynayan, hem birbirleriyle hem oyuncaklarla oynamaya bayılan 5 mükemmel kardeşten biri. kendini sevdiren, hareketli ve çok tatlı bir yavru. yaş mama yiyor, ufaktan kuru mama yemeye de çalışıyor. kısırlaştırma şartı ile sahiplendirilecektir. oyuncu sevecen hareketli",
+      "aramaEn": "kova kardeş 1 her mother gave birth at a workplace and left her there after raising her a bit. unfortunately, since it was not possible for them to live there, her path crossed with us. she is one of 5 wonderful siblings who love to play constantly, both with each other and with toys. she is an energetic, affectionate, and very sweet kitten. she eats wet food and is starting to try dry food. available for adoption on the condition of spaying/neutering. playful affectionate active"
     },
     {
       "id": "kopek-benek-85e94a",
@@ -19677,7 +19844,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-12T08:57:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -19731,7 +19898,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-11T10:51:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -19785,7 +19952,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-11T10:51:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -19845,7 +20012,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-09T09:55:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -19901,7 +20068,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-05-06T11:18:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -19965,7 +20132,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-28T11:57:18+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20027,10 +20194,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-24T08:11:08+00:00",
-      "guncelleme": "2026-12-21T11:34:07+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
+      "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
-      "arama": "sakız beyaz sakız, besleme sırasında bulunan çok sakin ve kendini sevdirmeye bayılan bir kedi. i̇lk bulunduğunda bakımsız ve kirliydi ancak şu an tertemiz. sizi gördüğü an yanınıza gelip sizinle iletişim kurmaya ve kendisini sevdirmeye çalışıyor. 1 yaş civarında, dişi ve kısırlaştırılmıştır. sakin sevecen"
+      "arama": "sakız beyaz sakız, besleme sırasında bulunan çok sakin ve kendini sevdirmeye bayılan bir kedi. i̇lk bulunduğunda bakımsız ve kirliydi ancak şu an tertemiz. sizi gördüğü an yanınıza gelip sizinle iletişim kurmaya ve kendisini sevdirmeye çalışıyor. 1 yaş civarında, dişi ve kısırlaştırılmıştır. sakin sevecen",
+      "aramaEn": "sakız white sakız is a very calm and affectionate cat who loves getting affection, found during a feeding routine. when she was first rescued her coat wasn't clean, but now she is completely clean and well-cared for. the moment she sees you, she comes over to talk and seek affection. she is around 1 year old, female, and spayed. calm affectionate"
     },
     {
       "id": "kedi-hank-fad120",
@@ -20085,7 +20254,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-23T06:39:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -20149,10 +20318,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-21T06:20:14+00:00",
-      "guncelleme": "2026-12-21T11:35:23+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
+      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "nana nana, oyun oynamayı seven ancak biraz korkak bir kedi. otoparkta annesi tarafından terk edilmiş halde kardeşleriyle bulundu. kardeşlerine göre daha çekingen olsa da sevilmek istediğinde kendini çok güzel sevdiriyor. yuvasında tam bir sakin melek olacak 2.5 aylık dişi bir kedi. oyuncu çekingen sevecen sakin"
+      "arama": "nana nana, oyun oynamayı seven ancak biraz korkak bir kedi. otoparkta annesi tarafından terk edilmiş halde kardeşleriyle bulundu. kardeşlerine göre daha çekingen olsa da sevilmek istediğinde kendini çok güzel sevdiriyor. yuvasında tam bir sakin melek olacak 2.5 aylık dişi bir kedi. oyuncu çekingen sevecen sakin",
+      "aramaEn": "nana nana is a playful kitten who is a bit shy at first. she was found in a parking lot with her siblings after being abandoned by their mother. although a little more fearful than her siblings, she warms up wonderfully when given affection. at 2.5 months old, this female kitten will be a calm angel in a home. playful shy affectionate calm"
     },
     {
       "id": "kedi-alex-9fb1f4",
@@ -20207,7 +20378,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-20T06:58:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -20271,7 +20442,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-17T09:20:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20329,7 +20500,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-15T12:36:44+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20391,7 +20562,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-15T09:07:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -20453,7 +20624,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-13T09:29:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20517,7 +20688,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-07T12:41:55+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -20577,7 +20748,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-07T11:40:45+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -20639,7 +20810,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-04-02T12:20:37+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20707,7 +20878,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-03-29T10:20:18+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -20769,7 +20940,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-28T11:28:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -20827,7 +20998,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-27T10:02:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20889,7 +21060,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-26T08:29:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -20951,7 +21122,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-25T10:12:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 yaşında",
       "yasMetniEn": "6 years old",
       "yasGrubu": "yetiskin",
@@ -21015,7 +21186,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-19T13:22:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -21073,7 +21244,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-19T11:57:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "9 aylık",
       "yasMetniEn": "9 months old",
       "yasGrubu": "yavru",
@@ -21135,7 +21306,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-19T08:20:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -21197,7 +21368,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-17T07:46:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -21259,7 +21430,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-16T13:35:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -21321,7 +21492,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-16T08:45:00+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -21379,7 +21550,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-15T12:56:00+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -21445,7 +21616,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-13T08:41:48+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -21505,7 +21676,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-12T07:27:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -21567,7 +21738,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-10T08:50:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -21627,7 +21798,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-10T06:38:36+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -21689,7 +21860,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-10T06:36:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -21747,7 +21918,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-09T06:40:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -21809,7 +21980,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-08T11:40:31+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -21869,7 +22040,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-03-08T08:33:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -21937,7 +22108,7 @@ window.KE_DATA = {
         }
       },
       "olusturma": "2026-03-02T17:07:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -21999,7 +22170,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-02-22T13:59:10+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4,5 yaşında",
       "yasMetniEn": "4.5 years old",
       "yasGrubu": "yetiskin",
@@ -22057,7 +22228,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-02-17T13:28:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "9 yaşında",
       "yasMetniEn": "9 years old",
       "yasGrubu": "kidemli",
@@ -22111,7 +22282,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-02-10T12:40:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -22165,7 +22336,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-02-06T11:28:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -22225,7 +22396,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-02-04T13:38:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 aylık",
       "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
@@ -22283,7 +22454,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-21T09:32:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -22335,7 +22506,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-21T07:44:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -22397,7 +22568,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-17T07:04:42+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -22457,7 +22628,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-15T17:35:13+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -22523,7 +22694,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-15T09:23:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -22585,7 +22756,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-13T07:19:29+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -22649,7 +22820,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-12T08:48:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -22713,7 +22884,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-11T05:21:43+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -22775,7 +22946,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-10T08:25:39+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -22835,7 +23006,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-05T17:35:16+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -22893,7 +23064,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-04T09:57:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -22951,7 +23122,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2026-01-04T09:57:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -23013,7 +23184,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-12-22T14:17:29+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -23075,7 +23246,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-12-22T12:13:07+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -23091,8 +23262,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Terrier melezi",
       "yasAy": 36,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -23142,7 +23313,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-12-11T09:38:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -23203,7 +23374,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-12-05T07:41:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -23264,7 +23435,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-12-05T07:41:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -23280,8 +23451,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 36,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -23328,7 +23499,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-11-29T12:02:58+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -23344,8 +23515,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 12,
-      "kiloKgMax": 16,
+      "kiloKg": 12.0,
+      "kiloKgMax": 16.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -23398,7 +23569,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-11-28T10:46:48+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -23460,7 +23631,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-11-23T09:32:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -23520,7 +23691,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-11-21T09:27:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -23576,7 +23747,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-11-12T09:39:15+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -23638,7 +23809,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-27T07:07:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -23696,7 +23867,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-20T12:30:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -23712,8 +23883,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 42,
-      "kiloKg": 25,
-      "kiloKgMax": 30,
+      "kiloKg": 25.0,
+      "kiloKgMax": 30.0,
       "boyut": "buyuk",
       "renk": null,
       "kisir": true,
@@ -23762,7 +23933,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-16T15:12:30+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -23778,8 +23949,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Bearded Collie melezi",
       "yasAy": 60,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -23825,7 +23996,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-15T10:30:27+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
       "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
@@ -23841,8 +24012,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Tarsus Çatalburun",
       "yasAy": 84,
-      "kiloKg": 15,
-      "kiloKgMax": 20,
+      "kiloKg": 15.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -23889,7 +24060,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-13T09:56:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "7 yaşında",
       "yasMetniEn": "7 years old",
       "yasGrubu": "kidemli",
@@ -23951,7 +24122,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-13T07:42:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -24015,7 +24186,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-06T08:11:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -24071,7 +24242,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-05T10:34:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -24127,7 +24298,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-05T10:34:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -24183,7 +24354,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-05T10:34:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -24199,8 +24370,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Setter",
       "yasAy": 66,
-      "kiloKg": 18,
-      "kiloKgMax": 24,
+      "kiloKg": 18.0,
+      "kiloKgMax": 24.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -24249,7 +24420,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-04T11:27:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5,5 yaşında",
       "yasMetniEn": "5.5 years old",
       "yasGrubu": "yetiskin",
@@ -24265,8 +24436,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 24,
-      "kiloKg": 5,
-      "kiloKgMax": 10,
+      "kiloKg": 5.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -24315,7 +24486,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-10-01T09:26:29+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -24375,7 +24546,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-29T10:26:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -24391,8 +24562,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Vizsla Melezi",
       "yasAy": 15,
-      "kiloKg": 14,
-      "kiloKgMax": 19,
+      "kiloKg": 14.0,
+      "kiloKgMax": 19.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -24438,7 +24609,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-26T12:53:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -24503,7 +24674,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-21T08:56:47+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -24565,7 +24736,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-19T08:59:28+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -24625,7 +24796,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-14T09:41:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -24686,7 +24857,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-09T09:04:12+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -24750,7 +24921,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-05T13:51:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -24810,7 +24981,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-09-05T10:34:04+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -24826,8 +24997,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -24876,7 +25047,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-08-20T09:52:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -24941,7 +25112,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-08-16T08:54:01+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -24957,8 +25128,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Melez",
       "yasAy": 24,
-      "kiloKg": 26,
-      "kiloKgMax": 32,
+      "kiloKg": 26.0,
+      "kiloKgMax": 32.0,
       "boyut": "buyuk",
       "renk": null,
       "kisir": true,
@@ -25011,7 +25182,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-08-10T14:34:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -25073,7 +25244,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-08-05T11:05:08+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -25135,7 +25306,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-08-05T05:49:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -25196,7 +25367,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-29T13:04:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -25263,7 +25434,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-26T08:18:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 aylık",
       "yasMetniEn": "4 months old",
       "yasGrubu": "yavru",
@@ -25279,8 +25450,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 15,
-      "kiloKg": 14,
-      "kiloKgMax": 18,
+      "kiloKg": 14.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -25329,7 +25500,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-23T12:56:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -25391,7 +25562,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-20T10:32:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -25447,7 +25618,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-15T10:23:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -25503,7 +25674,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-15T10:23:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -25559,7 +25730,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-15T10:23:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -25615,7 +25786,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-15T10:23:02+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -25678,7 +25849,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-15T09:53:06+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -25740,7 +25911,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-14T10:21:35+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -25802,7 +25973,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-07-10T07:38:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -25818,8 +25989,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -25866,7 +26037,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-30T08:42:55+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -25930,7 +26101,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-28T12:44:05+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -25992,7 +26163,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-24T15:26:10+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -26056,7 +26227,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-23T10:59:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -26120,7 +26291,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-19T11:58:39+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -26182,7 +26353,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-19T09:04:33+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -26242,7 +26413,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-18T10:20:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -26302,7 +26473,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-18T10:20:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -26318,8 +26489,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 4,
-      "kiloKgMax": 8,
+      "kiloKg": 4.0,
+      "kiloKgMax": 8.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -26370,7 +26541,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-18T09:01:32+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -26428,7 +26599,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-17T07:23:29+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -26493,7 +26664,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-16T14:32:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -26553,7 +26724,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-16T12:20:56+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -26569,8 +26740,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Golden Retriever melezi",
       "yasAy": 18,
-      "kiloKg": 15,
-      "kiloKgMax": 20,
+      "kiloKg": 15.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -26614,7 +26785,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-13T15:41:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -26670,7 +26841,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-10T09:13:00+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -26733,7 +26904,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-10T06:42:52+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
       "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
@@ -26793,7 +26964,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-09T12:58:35+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -26809,8 +26980,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -26856,7 +27027,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-07T09:57:38+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -26919,7 +27090,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-04T14:04:48+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 yaşında",
       "yasMetniEn": "8 years old",
       "yasGrubu": "kidemli",
@@ -26935,8 +27106,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 25,
-      "kiloKgMax": 30,
+      "kiloKg": 25.0,
+      "kiloKgMax": 30.0,
       "boyut": "buyuk",
       "renk": null,
       "kisir": true,
@@ -26981,7 +27152,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-04T12:58:17+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -27045,7 +27216,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-03T13:16:19+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -27106,7 +27277,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-02T18:11:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 yaşında",
       "yasMetniEn": "6 years old",
       "yasGrubu": "yetiskin",
@@ -27164,7 +27335,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-06-02T12:31:53+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -27227,7 +27398,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-29T08:58:14+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -27243,8 +27414,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Belgian Malinois",
       "yasAy": 30,
-      "kiloKg": 25,
-      "kiloKgMax": 30,
+      "kiloKg": 25.0,
+      "kiloKgMax": 30.0,
       "boyut": "buyuk",
       "renk": null,
       "kisir": true,
@@ -27290,7 +27461,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-28T13:30:34+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -27306,8 +27477,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 78,
-      "kiloKg": 6,
-      "kiloKgMax": 10,
+      "kiloKg": 6.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -27356,7 +27527,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-19T10:12:22+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -27372,8 +27543,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 15,
-      "kiloKgMax": 20,
+      "kiloKg": 15.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -27419,7 +27590,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-17T14:53:03+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -27475,7 +27646,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-14T10:18:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -27531,7 +27702,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-14T10:18:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 aylık",
       "yasMetniEn": "2 months old",
       "yasGrubu": "yavru",
@@ -27593,7 +27764,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-12T09:30:11+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -27658,7 +27829,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-10T05:54:54+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -27724,7 +27895,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-09T16:44:40+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -27787,7 +27958,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-05T11:52:18+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -27847,10 +28018,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-01T15:56:03+00:00",
-      "guncelleme": "2026-12-21T12:00:04+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
+      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "tomris tekir alanımızın göbüş kedisi tomris tam bir tekirdir. çok sevecen, sevgi dolu ve çok tatlı bir kedi. ona güzel bir aile arıyoruz. sevecen sevgi dolu"
+      "arama": "tomris tekir alanımızın göbüş kedisi tomris tam bir tekirdir. çok sevecen, sevgi dolu ve çok tatlı bir kedi. ona güzel bir aile arıyoruz. sevecen sevgi dolu",
+      "aramaEn": "tomris tabby tomris, the chubby cat of our sanctuary, is a true tabby. she is a very affectionate, loving, and sweet cat. we are looking for a wonderful family for her. affectionate loving"
     },
     {
       "id": "kopek-tonton-c3fbf1",
@@ -27907,7 +28080,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-05-01T06:56:57+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3,5 yaşında",
       "yasMetniEn": "3.5 years old",
       "yasGrubu": "yetiskin",
@@ -27963,10 +28136,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-28T09:15:59+00:00",
-      "guncelleme": "2026-12-21T11:58:59+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
+      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "picasso kardeşler sokak kedisi picasso kardeşler ömürlük yuvalarını arıyor! cins olmayan bu sevimli yavrular kısırlaştırma şartı ile yuvalandırılacaktır."
+      "arama": "picasso kardeşler sokak kedisi picasso kardeşler ömürlük yuvalarını arıyor! cins olmayan bu sevimli yavrular kısırlaştırma şartı ile yuvalandırılacaktır.",
+      "aramaEn": "picasso kardeşler domestic shorthair picasso siblings are looking for their forever homes! these lovely non-breed kittens will be adopted on the condition of spaying/neutering."
     },
     {
       "id": "kedi-gunes-4df94d",
@@ -28023,10 +28198,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-28T07:18:05+00:00",
-      "guncelleme": "2026-12-21T11:55:16+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
+      "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
-      "arama": "güneş sarman 1 yaşlarında dişi kısır güneş kızımız. çok sevgi dolu, sosyal bir kedicik. ona ailesini arıyoruz. sevecen sosyal"
+      "arama": "güneş sarman 1 yaşlarında dişi kısır güneş kızımız. çok sevgi dolu, sosyal bir kedicik. ona ailesini arıyoruz. sevecen sosyal",
+      "aramaEn": "güneş ginger tabby our female spayed cat güneş is around 1 year old. she is a very affectionate and social little cat. we are looking for a forever home for her. affectionate social"
     },
     {
       "id": "kopek-limon-3e9d86",
@@ -28086,7 +28263,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-24T09:26:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "4 yaşında",
       "yasMetniEn": "4 years old",
       "yasGrubu": "yetiskin",
@@ -28147,10 +28324,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-23T08:07:13+00:00",
-      "guncelleme": "2026-12-21T11:54:09+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
+      "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "suki tekir yavruluğundan beri bizimle olan suki, oyun oynamayı çok seven 1.5 yaşlarında dişi bir kedi. şansı bir türlü gülmeyen suki, kendisini sevgiyle sarıp sarmalayacak yuvasını arıyor. engelli kedi. oyuncu"
+      "arama": "suki tekir yavruluğundan beri bizimle olan suki, oyun oynamayı çok seven 1.5 yaşlarında dişi bir kedi. şansı bir türlü gülmeyen suki, kendisini sevgiyle sarıp sarmalayacak yuvasını arıyor. engelli kedi. oyuncu",
+      "aramaEn": "suki tabby cat suki, who has been with us since she was a kitten, is a playful 1.5-year-old female cat. she hasn't been lucky so far, but now she is looking for a loving forever home. disabled cat. playful"
     },
     {
       "id": "kedi-behzat-7d733d",
@@ -28201,10 +28380,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-22T07:54:09+00:00",
-      "guncelleme": "2026-12-21T11:53:02+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
+      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "behzat british shorthair behzat, üretim mağduru bir çocuk. defalarca çiftleştirilmiş ve kötü koşullarda bakılmış 3 yaşlarındaki bu çocuk, hayatı boyunca güvende olacağı, çok sevileceği ailesini arıyor. üretim mağduru, defalarca çiftleştirilmiş ve kötü koşullarda bakılmış."
+      "arama": "behzat british shorthair behzat, üretim mağduru bir çocuk. defalarca çiftleştirilmiş ve kötü koşullarda bakılmış 3 yaşlarındaki bu çocuk, hayatı boyunca güvende olacağı, çok sevileceği ailesini arıyor. üretim mağduru, defalarca çiftleştirilmiş ve kötü koşullarda bakılmış.",
+      "aramaEn": "behzat british shorthair behzat is a victim of breeding. this 3-year-old male cat, who was mated repeatedly and kept in poor conditions, is looking for a loving home where he will be safe for the rest of his life. victim of overbreeding, mated repeatedly and kept in poor conditions."
     },
     {
       "id": "kedi-lusie-e7ecd8",
@@ -28259,10 +28440,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-21T15:49:16+00:00",
-      "guncelleme": "2026-12-21T11:52:00+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
+      "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
-      "arama": "lusie scottish fold lusie üretim çocuklarından biri maalesef. 8 aylık dişi bir kız. çok sakin, sosyal biblo gibi bir bebek, ailesini arıyor. sakin sosyal"
+      "arama": "lusie scottish fold lusie üretim çocuklarından biri maalesef. 8 aylık dişi bir kız. çok sakin, sosyal biblo gibi bir bebek, ailesini arıyor. sakin sosyal",
+      "aramaEn": "lusie scottish fold lusie is unfortunately one of the cats rescued from a breeding facility. she is an 8-month-old female kitten. she is a very calm, social baby looking for her forever home. calm social"
     },
     {
       "id": "kedi-yildiz-d1f398",
@@ -28317,10 +28500,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-04-17T10:37:43+00:00",
-      "guncelleme": "2026-12-21T11:50:54+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 aylık",
+      "yasMetniEn": "3 months old",
       "yasGrubu": "yavru",
-      "arama": "yıldız tekir 3 aylık dişi bir kedi olan yıldız, parkta yürümekte zorlanırken bulundu. hafif bir incinme yaşamış olan bebek, tedavisinin ardından sağlığına kavuştu ve şimdi neşeyle koşup oynuyor. çok sevecen, konuşkan ve tatlı bir tekir olan yıldız, ömürlük yuvasını arıyor. zamanı geldiğinde kısırlaştırma şartı ile sahiplendirilecektir. yıldız parkı'nda bulunduğunda ters basmaktan ötürü bacağı incindiği için yürümekte zorlanıyordu, şu an tamamen iyileşti ve sorunsuz koşup oynayabiliyor. sevecen oyuncu"
+      "arama": "yıldız tekir 3 aylık dişi bir kedi olan yıldız, parkta yürümekte zorlanırken bulundu. hafif bir incinme yaşamış olan bebek, tedavisinin ardından sağlığına kavuştu ve şimdi neşeyle koşup oynuyor. çok sevecen, konuşkan ve tatlı bir tekir olan yıldız, ömürlük yuvasını arıyor. zamanı geldiğinde kısırlaştırma şartı ile sahiplendirilecektir. yıldız parkı'nda bulunduğunda ters basmaktan ötürü bacağı incindiği için yürümekte zorlanıyordu, şu an tamamen iyileşti ve sorunsuz koşup oynayabiliyor. sevecen oyuncu",
+      "aramaEn": "yıldız tabby yıldız is a 3-month-old female kitten found in a park with a minor leg injury that made it hard for her to walk. after proper care, she has fully recovered and is now happily running and playing around. a very affectionate, vocal, and sweet tabby, yıldız is looking for her forever home. adoption is subject to a spay agreement when she reaches the appropriate age. when found in yıldız park, she had difficulty walking due to a minor leg injury from landing wrong, but she has now fully recovered and can run and play without any issues. affectionate playful"
     },
     {
       "id": "kopek-defne-870a1b",
@@ -28331,8 +28516,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 18,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -28379,7 +28564,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-26T12:35:26+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
       "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
@@ -28395,8 +28580,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Australian Collie",
       "yasAy": 10,
-      "kiloKg": 12,
-      "kiloKgMax": 18,
+      "kiloKg": 12.0,
+      "kiloKgMax": 18.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -28442,7 +28627,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-17T13:07:50+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "10 aylık",
       "yasMetniEn": "10 months old",
       "yasGrubu": "yavru",
@@ -28504,10 +28689,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-05T14:10:57+00:00",
-      "guncelleme": "2026-12-21T11:49:51+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
+      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "karabiber tekir tekir aşkı başkadır. doğduğundan beri bizimle olan karabiber, henüz yuvalandıramadıklarımızdan. kendine has çok güzel bir surata sahip. oyuncu, sevecen ve sosyal, dünyalar iyisi bir kedi. karabiber artık ailesiyle buluşsun. oyuncu sevecen sosyal"
+      "arama": "karabiber tekir tekir aşkı başkadır. doğduğundan beri bizimle olan karabiber, henüz yuvalandıramadıklarımızdan. kendine has çok güzel bir surata sahip. oyuncu, sevecen ve sosyal, dünyalar iyisi bir kedi. karabiber artık ailesiyle buluşsun. oyuncu sevecen sosyal",
+      "aramaEn": "karabiber tabby the love for a tabby is something special. karabiber, who has been with us since birth, is one of those we haven't been able to find a home for yet. karabiber has a beautiful, unique face. a wonderful cat who is playful, affectionate, and social. let's help karabiber meet their family. playful affectionate social"
     },
     {
       "id": "kopek-myles-bad49b",
@@ -28564,7 +28751,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-02T11:29:09+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
       "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
@@ -28624,10 +28811,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-01T14:28:48+00:00",
-      "guncelleme": "2026-12-21T11:47:16+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "5 yaşında",
+      "yasMetniEn": "5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "tonton tekir sevgi nedir bilmeyen tonton, orta yaşlarda, kısır, 3 bacaklı dünyalar tatlısı bir çocuk. tombik, yemeyi çok seven ama sevilmekten deli gibi korkan, elinizi uzattığınızda kaskatı kesilen tonton ailesini arıyor. 3 bacaklı. çekingen"
+      "arama": "tonton tekir sevgi nedir bilmeyen tonton, orta yaşlarda, kısır, 3 bacaklı dünyalar tatlısı bir çocuk. tombik, yemeyi çok seven ama sevilmekten deli gibi korkan, elinizi uzattığınızda kaskatı kesilen tonton ailesini arıyor. 3 bacaklı. çekingen",
+      "aramaEn": "tonton domestic shorthair tonton, who has never known love, is a middle-aged, neutered, three-legged sweet cat. he is chubby and loves to eat, but he is extremely afraid of being petted and freezes when you reach out your hand. tonton is looking for his forever family. three-legged. shy"
     },
     {
       "id": "kopek-max-cd39e5",
@@ -28678,7 +28867,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-01T13:30:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -28734,7 +28923,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-03-01T13:30:49+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -28750,8 +28939,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": null,
-      "kiloKg": 18,
-      "kiloKgMax": 24,
+      "kiloKg": 18.0,
+      "kiloKgMax": 24.0,
       "boyut": "orta",
       "renk": null,
       "kisir": null,
@@ -28792,7 +28981,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-28T15:16:21+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
       "yasMetniEn": null,
       "yasGrubu": null,
@@ -28852,10 +29041,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-27T05:59:26+00:00",
-      "guncelleme": "2026-12-21T11:46:05+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": null,
+      "yasMetniEn": null,
       "yasGrubu": null,
-      "arama": "köfte sokak kedisi genç olduğunu tahmin ettiğimiz köfte tam bir pofuduk. dişi, kısır, sevecen ve sevilmeyi seven bu güzel kızımız yeni ailesini arıyor. sevecen"
+      "arama": "köfte sokak kedisi genç olduğunu tahmin ettiğimiz köfte tam bir pofuduk. dişi, kısır, sevecen ve sevilmeyi seven bu güzel kızımız yeni ailesini arıyor. sevecen",
+      "aramaEn": "köfte domestic longhair köfte, who we estimate to be young, is a truly fluffy cat. this beautiful, spayed female is affectionate and loves being petted, and she is looking for her forever family. affectionate"
     },
     {
       "id": "kopek-alissa-10665e",
@@ -28866,8 +29057,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 25,
-      "kiloKgMax": 30,
+      "kiloKg": 25.0,
+      "kiloKgMax": 30.0,
       "boyut": "buyuk",
       "renk": null,
       "kisir": true,
@@ -28916,7 +29107,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-21T10:53:24+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -28981,7 +29172,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-18T11:23:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -28997,8 +29188,8 @@ window.KE_DATA = {
       "konum": "Gönüllü geçici yuva",
       "cins": "Terrier",
       "yasAy": 12,
-      "kiloKg": 5,
-      "kiloKgMax": 9,
+      "kiloKg": 5.0,
+      "kiloKgMax": 9.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -29046,7 +29237,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-10T08:34:20+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1 yaşında",
       "yasMetniEn": "1 year old",
       "yasGrubu": "yetiskin",
@@ -29108,10 +29299,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-08T12:40:24+00:00",
-      "guncelleme": "2026-12-21T11:45:02+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2 yaşında",
+      "yasMetniEn": "2 years old",
       "yasGrubu": "yetiskin",
-      "arama": "piraye exotic shorthair piraye 2 yaşlarında dişi bir exotic shorthair kedi. sakin ve sosyal bir kedicik. besleme sırasında sokaktan bulunan piraye, üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sokakta bulunduktan sonra üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sakin sosyal"
+      "arama": "piraye exotic shorthair piraye 2 yaşlarında dişi bir exotic shorthair kedi. sakin ve sosyal bir kedicik. besleme sırasında sokaktan bulunan piraye, üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sokakta bulunduktan sonra üst solunum yolu tedavisi gördü. şu an sağlığında bir problem yok. sakin sosyal",
+      "aramaEn": "piraye exotic shorthair piraye is a female exotic shorthair cat around 2 years old. she is a calm and social kitty. rescued from the street during feeding, piraye underwent treatment for an upper respiratory infection. currently, she has no health issues. she received upper respiratory tract treatment after being found on the street. currently, she has no health issues. calm social"
     },
     {
       "id": "kedi-sutlu-0b8062",
@@ -29169,10 +29362,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-07T11:06:04+00:00",
-      "guncelleme": "2026-12-21T11:40:00+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
+      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "sütlü sokak kedisi sütlü, 3 yaşlarında kısırlaştırılmış erkek bir kedi. çok iyi huylu, sevecen ve tatlı bir mizaçla evin neşesi olmaya aday. uysal sevecen"
+      "arama": "sütlü sokak kedisi sütlü, 3 yaşlarında kısırlaştırılmış erkek bir kedi. çok iyi huylu, sevecen ve tatlı bir mizaçla evin neşesi olmaya aday. uysal sevecen",
+      "aramaEn": "sütlü domestic cat sütlü is a neutered male cat around 3 years old. he is very gentle, affectionate, and sweet-tempered, ready to bring joy to his new home. gentle affectionate"
     },
     {
       "id": "kedi-patates-3e5bfb",
@@ -29227,10 +29422,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-02-06T10:52:51+00:00",
-      "guncelleme": "2026-12-21T11:38:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
+      "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
-      "arama": "patates sarman patates, 3 yaşlarında kısır erkek bir sarman kedi. çok sevecen, tatlı ve tonton bir çocuk. sevecen"
+      "arama": "patates sarman patates, 3 yaşlarında kısır erkek bir sarman kedi. çok sevecen, tatlı ve tonton bir çocuk. sevecen",
+      "aramaEn": "patates orange tabby patates is a neutered male orange tabby cat around 3 years old. he is very affectionate, sweet, and wonderfully chubby. affectionate"
     },
     {
       "id": "kopek-nine-0c277b",
@@ -29285,7 +29482,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-31T07:37:59+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "10,5 yaşında",
       "yasMetniEn": "10.5 years old",
       "yasGrubu": "kidemli",
@@ -29301,8 +29498,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 8,
-      "kiloKg": 14,
-      "kiloKgMax": 20,
+      "kiloKg": 14.0,
+      "kiloKgMax": 20.0,
       "boyut": "orta",
       "renk": null,
       "kisir": true,
@@ -29351,7 +29548,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-27T12:37:17+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "8 aylık",
       "yasMetniEn": "8 months old",
       "yasGrubu": "yavru",
@@ -29367,8 +29564,8 @@ window.KE_DATA = {
       "konum": null,
       "cins": "Melez",
       "yasAy": 30,
-      "kiloKg": 6,
-      "kiloKgMax": 10,
+      "kiloKg": 6.0,
+      "kiloKgMax": 10.0,
       "boyut": "kucuk",
       "renk": null,
       "kisir": true,
@@ -29413,7 +29610,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-27T08:45:41+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "2,5 yaşında",
       "yasMetniEn": "2.5 years old",
       "yasGrubu": "yetiskin",
@@ -29480,7 +29677,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-24T09:13:23+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "3 yaşında",
       "yasMetniEn": "3 years old",
       "yasGrubu": "yetiskin",
@@ -29547,10 +29744,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-18T08:37:22+00:00",
-      "guncelleme": "2026-12-21T11:37:43+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "1,5 yaşında",
+      "yasMetniEn": "1.5 years old",
       "yasGrubu": "yetiskin",
-      "arama": "füme sokak kedisi uysal, bütün gün oturup okşansın, arada yatsın uyusun, yemek yesin... çok sakin, sosyal, diğer kedilerle sorunsuz bir beyefendi. 1-2 yaşlarında erkek, kısır oğlumuz yuvasını arıyor. uysal sakin sosyal sevecen"
+      "arama": "füme sokak kedisi uysal, bütün gün oturup okşansın, arada yatsın uyusun, yemek yesin... çok sakin, sosyal, diğer kedilerle sorunsuz bir beyefendi. 1-2 yaşlarında erkek, kısır oğlumuz yuvasını arıyor. uysal sakin sosyal sevecen",
+      "aramaEn": "füme domestic shorthair gentle, loves sitting and being petted all day, taking naps, and eating... a very calm, social gentleman who gets along great with other cats. our sweet neutered male, around 1-2 years old, is looking for his forever home. docile calm social affectionate"
     },
     {
       "id": "kopek-tofi-103259",
@@ -29608,7 +29807,7 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-17T07:13:51+00:00",
-      "guncelleme": "2026-12-21T10:47:56+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6,5 yaşında",
       "yasMetniEn": "6.5 years old",
       "yasGrubu": "yetiskin",
@@ -29670,10 +29869,12 @@ window.KE_DATA = {
         "geriye": true
       },
       "olusturma": "2025-01-11T17:24:06+00:00",
-      "guncelleme": "2026-12-21T11:36:35+00:00",
+      "guncelleme": "2026-12-22T20:07:55+00:00",
       "yasMetni": "6 aylık",
+      "yasMetniEn": "6 months old",
       "yasGrubu": "yavru",
-      "arama": "puantiye smokin 6 aylık dişi, kısır puantiye yuva arıyor. elimizde büyüyen puantiye'nin kardeşleri yuvalandı ama kendisi bizimle kaldı. puantiye çok sevgi dolu, uykucu ve oyun oynamayı seven tatlı mı tatlı bir bebek. sevecen sakin oyuncu"
+      "arama": "puantiye smokin 6 aylık dişi, kısır puantiye yuva arıyor. elimizde büyüyen puantiye'nin kardeşleri yuvalandı ama kendisi bizimle kaldı. puantiye çok sevgi dolu, uykucu ve oyun oynamayı seven tatlı mı tatlı bir bebek. sevecen sakin oyuncu",
+      "aramaEn": "puantiye tuxedo 6-month-old spayed female puantiye is looking for a forever home. raised in our care, her siblings were adopted, but puantiye stayed with us. she is a very affectionate, sleepy, and playful sweet baby. affectionate calm playful"
     }
   ]
 };
